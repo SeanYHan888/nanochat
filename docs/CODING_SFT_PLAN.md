@@ -325,7 +325,10 @@ init_lr_frac = 0.02         # Start with low LR (we're fine-tuning)
 ## Implementation Checklist
 
 - [x] Inspect LeetCode dataset schema (verified: has query/response fields)
-- [ ] Create `tasks/leetcode.py` with difficulty filtering
+- [ ] Create `tasks/leetcode.py` with difficulty filtering **and basic hygiene**
+    - [ ] Drop rows missing `query` or `response`
+    - [ ] Dedupe by `question_id` / `task_id`
+    - [ ] Truncate overly long prompt/response pairs to fit SFT context
 - [ ] Test with 10 examples manually
     ```python
     from tasks.leetcode import LeetCode
@@ -335,9 +338,15 @@ init_lr_frac = 0.02         # Start with low LR (we're fine-tuning)
 - [ ] Integrate into `scripts/chat_sft.py`
     - [ ] Add import
     - [ ] Add to TaskMixture (3K problems recommended)
+    - [ ] Optionally use a short `TaskSequence` warmup on Easy-only before mixing Easy+Medium
 - [ ] Create `tasks/leetcode_eval.py` (optional but recommended)
-    - [ ] Implement test execution logic
+    - [ ] Reuse `extract_program`-style code block parsing from `tasks/humaneval.py`
+    - [ ] Run code via `nanochat.execution.execute_code` (sandboxed) instead of raw `exec`
+    - [ ] Report both `pass@1` and execution errors/timeouts
     - [ ] Add to eval metrics in chat_sft.py
+- [ ] Wire optional post-run HumanEval check into `speedrun.sh` comments/flow (documented invocation)
+- [ ] Guard `@torch.compile` in `nanochat/adamw.py` and `nanochat/muon.py` with a `maybe_compile` helper for Python 3.14+ compatibility
+- [ ] Ensure `rustbpe` is built (`maturin develop`) and tokenizer vocab matches training before SFT
 - [ ] Run test training (1 GPU, small dataset)
     ```bash
     python -m scripts.chat_sft --num_iterations=100
@@ -356,6 +365,17 @@ init_lr_frac = 0.02         # Start with low LR (we're fine-tuning)
     - [ ] Adjust num_epochs (try 2-3 if underfitting)
     - [ ] Adjust difficulty mix
     - [ ] Adjust total coding examples
+
+## Additional Improvements
+
+- **Prompt consistency:** Inject a shared coding system prompt (e.g., “You are an expert coding assistant; return a single ```python``` block without extra text.”) to make completions easier to parse/evaluate.
+- **Length controls:** Enforce a max combined token/char budget per LeetCode example (prompt + response) and drop/trim outliers; coding samples are long.
+- **Sampling balance:** If using a flat `TaskMixture`, set explicit weights so coding is ~10–15% of tokens; or warm up with a short Easy-only `TaskSequence` then mix Easy+Medium.
+- **Eval robustness:** Use temperature 0, fixed max_tokens, and log failing prompts/outputs. Keep a 5-problem smoke test before full eval. Reuse the HumanEval parsing/sandbox path to avoid eval drift.
+- **Safety:** The execution helper already sandboxes; keep disallowing network/file writes and log exceptions separately from test failures.
+- **Offline/cache:** Allow a `--leetcode_local` path override and/or pre-cache HF dataset so training/eval works without live downloads.
+- **Training stability:** Since coding sequences are longer, consider slightly lower LR or more grad accumulation, and track both coding metrics plus validation loss at a steady cadence.
+- **Runtime quirks:** Wrap any `torch.compile` usage with a `maybe_compile` helper to stay compatible with Python 3.14+; confirm `rustbpe` is built before SFT to avoid tokenizer crashes.
 
 ## Expected Timeline
 
