@@ -29,6 +29,7 @@ from tasks.gsm8k import GSM8K
 from tasks.smoltalk import SmolTalk
 from tasks.customjson import CustomJSON
 from tasks.spellingbee import SimpleSpelling, SpellingBee
+from tasks.leetcode import LeetCode
 
 # -----------------------------------------------------------------------------
 # SFT Hyperparameters
@@ -55,6 +56,11 @@ eval_every = 100
 eval_steps = 100
 eval_metrics_every = 200
 eval_metrics_max_problems = 1024
+leetcode_local_path = "" # optional local path override for LeetCode HF dataset
+leetcode_easy_stop = 1000
+leetcode_medium_stop = 2000
+leetcode_max_eval = 100
+leetcode_system_prompt = "You are an expert coding assistant. Return a single ```python``` block with your solution and minimal explanation."
 # now allow CLI to override the settings via the configurator lol
 config_keys = [k for k,v in globals().items() if not k.startswith('_') and isinstance(v, (int, float, bool, str))]
 exec(open(os.path.join('nanochat', 'configurator.py')).read()) # overrides from command line or config file
@@ -89,7 +95,9 @@ train_ds = TaskMixture([
     CustomJSON(filepath=identity_conversations_filepath), # 1K rows of synthetic identity conversations
     SimpleSpelling(size=300, split="train"), # 300 rows of Simple Spelling (e.g. spell the word 'apple')
     SpellingBee(size=300, split="train"), # 300 rows of Spelling Bee (e.g. how many 'r' are in 'strawberry'?)
-]) # 2.3K + 1.1K + 8K + 10K + 1K + 0.3K + 0.3K = 23K rows
+    LeetCode(split="train", difficulty="Easy", stop=leetcode_easy_stop, local_path=leetcode_local_path, system_prompt=leetcode_system_prompt), # coding Easy
+    LeetCode(split="train", difficulty="Medium", stop=leetcode_medium_stop, local_path=leetcode_local_path, system_prompt=leetcode_system_prompt), # coding Medium
+]) # ~26K rows with coding added (depends on stop sizes)
 val_ds = SmolTalk(split="test") # general conversations, 24K rows (though we don't actually use all of it)
 
 # -----------------------------------------------------------------------------
@@ -168,6 +176,9 @@ def get_lr_multiplier(it):
 # Go!
 step = 0
 train_iter = iter(train_loader)
+train_loss_item = float("nan")
+val_loss = float("nan")
+metrics = {}
 for step in range(num_iterations):
     last_step = step == num_iterations - 1
 
@@ -200,6 +211,25 @@ for step in range(num_iterations):
             # note that because these are inside no_grad, we can usually afford to at least ~2X the batch size
             metrics["mmlu_acc"] = run_chat_eval("MMLU", model, tokenizer, engine, batch_size=device_batch_size*2, max_problems=eval_metrics_max_problems)
             metrics["arc_easy_acc"] = run_chat_eval("ARC-Easy", model, tokenizer, engine, batch_size=device_batch_size*2, max_problems=eval_metrics_max_problems)
+            metrics["leetcode_pass@1"] = run_chat_eval(
+                "LeetCode",
+                model,
+                tokenizer,
+                engine,
+                max_new_tokens=512,
+                temperature=0.0,
+                max_problems=min(eval_metrics_max_problems, leetcode_max_eval),
+                task_kwargs={"local_path": leetcode_local_path, "stop": leetcode_max_eval, "system_prompt": leetcode_system_prompt},
+            )
+            metrics["humaneval_pass@1"] = run_chat_eval(
+                "HumanEval",
+                model,
+                tokenizer,
+                engine,
+                max_new_tokens=512,
+                temperature=0.0,
+                max_problems=eval_metrics_max_problems,
+            )
         metrics_str = ', '.join(f'{k}: {v:.6f}' for k, v in metrics.items())
         print0(f"Step {step:05d} | {metrics_str}")
         wandb_run.log({

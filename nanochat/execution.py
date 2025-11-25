@@ -307,6 +307,13 @@ def execute_code(
         'hello world\\n'
     """
 
+    if platform.system() == "Darwin":
+        # Prefer fork on macOS to avoid spawn main-guard issues in eval subprocesses
+        try:
+            multiprocessing.set_start_method("fork", force=True)
+        except RuntimeError:
+            pass
+
     manager = multiprocessing.Manager()
     result_dict = manager.dict()
 
@@ -346,4 +353,3 @@ def execute_code(
         timeout=result_dict["timeout"],
         memory_exceeded=result_dict["memory_exceeded"],
     )
-

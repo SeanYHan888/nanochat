@@ -6,6 +6,12 @@ import torch
 import torch.distributed as dist
 from torch import Tensor
 
+def _maybe_compile(fn):
+    try:
+        return torch.compile(fn)
+    except Exception:
+        return fn
+
 
 class DistAdamW(torch.optim.Optimizer):
     """
@@ -16,7 +22,6 @@ class DistAdamW(torch.optim.Optimizer):
         defaults = dict(lr=lr, betas=betas, eps=eps, weight_decay=weight_decay)
         super().__init__(param_groups, defaults)
 
-    @torch.compile
     @torch.no_grad()
     def step(self):
         rank = dist.get_rank()
@@ -74,3 +79,6 @@ class DistAdamW(torch.optim.Optimizer):
                 idx += 1
                 all_reduce_futures.append(dist.all_gather_into_tensor(p, p_slice, async_op=True).get_future())
         torch.futures.collect_all(all_reduce_futures).wait()
+
+# guard torch.compile for environments where it may fail (e.g., newer Python versions)
+DistAdamW.step = _maybe_compile(DistAdamW.step)

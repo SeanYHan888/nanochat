@@ -20,6 +20,7 @@ from nanochat.checkpoint_manager import load_model
 from nanochat.engine import Engine
 
 from tasks.humaneval import HumanEval
+from tasks.leetcode_eval import LeetCodeEval
 from tasks.mmlu import MMLU
 from tasks.arc import ARC
 from tasks.gsm8k import GSM8K
@@ -158,8 +159,9 @@ def run_categorical_eval(task_object, tokenizer, model, batch_size, max_problems
 
 def run_chat_eval(task_name, model, tokenizer, engine,
                    batch_size=1, num_samples=1, max_new_tokens=512, temperature=0.0, top_k=50,
-                   max_problems=None):
+                   max_problems=None, task_kwargs=None):
     # Create the evaluation object
+    task_kwargs = task_kwargs or {}
     task_module = {
         'HumanEval': HumanEval,
         'MMLU': partial(MMLU, subset="all", split="test"),
@@ -167,8 +169,9 @@ def run_chat_eval(task_name, model, tokenizer, engine,
         'ARC-Challenge': partial(ARC, subset="ARC-Challenge", split="test"),
         'GSM8K': partial(GSM8K, subset="main", split="test"),
         'SpellingBee': partial(SpellingBee, size=256, split="test"),
+        'LeetCode': LeetCodeEval,
     }[task_name]
-    task_object = task_module()
+    task_object = task_module(**task_kwargs)
     # Run the evaluation
     if task_object.eval_type == 'generative':
         acc = run_generative_eval(task_object, tokenizer, model, engine, num_samples, max_new_tokens, temperature, top_k, max_problems=max_problems)

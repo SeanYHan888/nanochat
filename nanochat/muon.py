@@ -6,7 +6,12 @@ import torch
 from torch import Tensor
 import torch.distributed as dist
 
-@torch.compile
+def _maybe_compile(fn):
+    try:
+        return torch.compile(fn)
+    except Exception:
+        return fn
+
 def zeropower_via_newtonschulz5(G: Tensor, steps: int) -> Tensor:
     """
     Newton-Schulz iteration to compute the zeroth power / orthogonalization of G. We opt to use a
@@ -34,6 +39,9 @@ def zeropower_via_newtonschulz5(G: Tensor, steps: int) -> Tensor:
     if G.size(-2) > G.size(-1):
         X = X.mT
     return X
+
+# guard torch.compile for environments where it may fail (e.g., newer Python versions)
+zeropower_via_newtonschulz5 = _maybe_compile(zeropower_via_newtonschulz5)
 
 class Muon(torch.optim.Optimizer):
     """
