@@ -7,6 +7,13 @@ import torch.distributed as dist
 from torch import Tensor
 
 
+# Helper to handle torch.compile support (e.g. fails on Python 3.14)
+def maybe_compile(fn):
+    try:
+        return torch.compile(fn)
+    except RuntimeError:
+        return fn
+
 class DistAdamW(torch.optim.Optimizer):
     """
     Distributed AdamW optimizer.
@@ -16,7 +23,7 @@ class DistAdamW(torch.optim.Optimizer):
         defaults = dict(lr=lr, betas=betas, eps=eps, weight_decay=weight_decay)
         super().__init__(param_groups, defaults)
 
-    @torch.compile
+    @maybe_compile
     @torch.no_grad()
     def step(self):
         rank = dist.get_rank()

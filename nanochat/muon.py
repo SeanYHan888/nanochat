@@ -6,7 +6,14 @@ import torch
 from torch import Tensor
 import torch.distributed as dist
 
-@torch.compile
+# Helper to handle torch.compile support (e.g. fails on Python 3.14)
+def maybe_compile(fn):
+    try:
+        return torch.compile(fn)
+    except RuntimeError:
+        return fn
+
+@maybe_compile
 def zeropower_via_newtonschulz5(G: Tensor, steps: int) -> Tensor:
     """
     Newton-Schulz iteration to compute the zeroth power / orthogonalization of G. We opt to use a

@@ -29,6 +29,9 @@ from tasks.gsm8k import GSM8K
 from tasks.smoltalk import SmolTalk
 from tasks.customjson import CustomJSON
 from tasks.spellingbee import SimpleSpelling, SpellingBee
+from tasks.leetcode import LeetCode
+from tasks.leetcode_eval import evaluate_leetcode_pass_at_1
+# from tasks.humaneval import evaluate_humaneval # TODO: Implement HumanEval wrapper if needed
 
 # -----------------------------------------------------------------------------
 # SFT Hyperparameters
@@ -89,7 +92,10 @@ train_ds = TaskMixture([
     CustomJSON(filepath=identity_conversations_filepath), # 1K rows of synthetic identity conversations
     SimpleSpelling(size=300, split="train"), # 300 rows of Simple Spelling (e.g. spell the word 'apple')
     SpellingBee(size=300, split="train"), # 300 rows of Spelling Bee (e.g. how many 'r' are in 'strawberry'?)
-]) # 2.3K + 1.1K + 8K + 10K + 1K + 0.3K + 0.3K = 23K rows
+    # NEW: Add LeetCode problems (Conservative Strategy)
+    LeetCode(split="train", difficulty="Easy", stop=1000),    # 1K easy coding
+    LeetCode(split="train", difficulty="Medium", stop=2000),  # 2K medium coding
+]) # 2.3K + 1.1K + 8K + 10K + 1K + 0.3K + 0.3K + 3K = 26K rows
 val_ds = SmolTalk(split="test") # general conversations, 24K rows (though we don't actually use all of it)
 
 # -----------------------------------------------------------------------------
@@ -200,6 +206,9 @@ for step in range(num_iterations):
             # note that because these are inside no_grad, we can usually afford to at least ~2X the batch size
             metrics["mmlu_acc"] = run_chat_eval("MMLU", model, tokenizer, engine, batch_size=device_batch_size*2, max_problems=eval_metrics_max_problems)
             metrics["arc_easy_acc"] = run_chat_eval("ARC-Easy", model, tokenizer, engine, batch_size=device_batch_size*2, max_problems=eval_metrics_max_problems)
+            # NEW: Coding evaluations
+            metrics["leetcode_pass@1"] = evaluate_leetcode_pass_at_1(model, tokenizer, engine, max_problems=100)
+            metrics["humaneval_pass@1"] = run_chat_eval("HumanEval", model, tokenizer, engine, batch_size=device_batch_size*2, max_problems=eval_metrics_max_problems)
         metrics_str = ', '.join(f'{k}: {v:.6f}' for k, v in metrics.items())
         print0(f"Step {step:05d} | {metrics_str}")
         wandb_run.log({
