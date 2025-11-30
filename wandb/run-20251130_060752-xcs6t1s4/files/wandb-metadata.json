@@ -1,0 +1,91 @@
+{
+  "os": "Linux-6.8.0-60-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2025-11-30T06:07:52.013911Z",
+  "args": [
+    "--depth=20",
+    "--run=codingsft"
+  ],
+  "program": "-m scripts.base_train",
+  "git": {
+    "remote": "https://github.com/SeanYHan888/nanochat.git",
+    "commit": "19367282bcaf0a234628317102adff4f46bc77cc"
+  },
+  "email": "can.not.fand@gmail.com",
+  "root": "/home/ubuntu/nanochat",
+  "host": "192-222-54-190",
+  "executable": "/home/ubuntu/nanochat/.venv/bin/python3",
+  "cpu_count": 104,
+  "cpu_count_logical": 208,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_count": 8,
+  "disk": {
+    "/": {
+      "total": "23443440275456",
+      "used": "60656205824"
+    }
+  },
+  "memory": {
+    "total": "1902330626048"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-336bdaa6-2afe-eb8f-e0c2-78f42c45e948"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-5d246764-feb2-8334-a236-8d5b90861e55"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-72ea9100-aa25-408e-38f7-64e7d2cd08f3"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-e7701065-30ba-27de-9797-8fce8da31d1f"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-00d8bdd8-ed9f-af3c-211a-d410d032c34c"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-5c6efbca-c58d-00e4-e0cc-294c7fda3924"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-edef5ae8-c20d-0917-e2c4-bb7973237192"
+    },
+    {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-834ff4b6-ed32-2599-3cfe-fa50853162e5"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "bdy4s799rdf9egwa4tu65bsm5ly3p0yw"
+}
