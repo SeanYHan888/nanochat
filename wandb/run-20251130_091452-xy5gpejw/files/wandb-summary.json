@@ -1,0 +1,1 @@
+{"total_training_flops":1481025669939855360,"val/bpb":0.39534126202594144,"train/mfu":48.722031875541134,"total_training_time":415.4311909675598,"train/lrm":0.07071163587744589,"train/dt":0.4749002456665039,"_wandb":{"runtime":566},"_timestamp":1.7644946560973318e+09,"_step":86,"step":809,"_runtime":566,"train/tok_per_sec":1103996,"train/loss":1.2121418247368618}

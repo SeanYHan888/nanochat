@@ -1,0 +1,137 @@
+_wandb:
+    value:
+        cli_version: 0.21.3
+        e:
+            bdy4s799rdf9egwa4tu65bsm5ly3p0yw:
+                args:
+                    - --depth=20
+                    - --run=codingsft
+                cpu_count: 104
+                cpu_count_logical: 208
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "23443440275456"
+                        used: "60656205824"
+                email: can.not.fand@gmail.com
+                executable: /home/ubuntu/nanochat/.venv/bin/python3
+                git:
+                    commit: 19367282bcaf0a234628317102adff4f46bc77cc
+                    remote: https://github.com/SeanYHan888/nanochat.git
+                gpu: NVIDIA H100 80GB HBM3
+                gpu_count: 8
+                gpu_nvidia:
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-336bdaa6-2afe-eb8f-e0c2-78f42c45e948
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-5d246764-feb2-8334-a236-8d5b90861e55
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-72ea9100-aa25-408e-38f7-64e7d2cd08f3
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-e7701065-30ba-27de-9797-8fce8da31d1f
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-00d8bdd8-ed9f-af3c-211a-d410d032c34c
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-5c6efbca-c58d-00e4-e0cc-294c7fda3924
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-edef5ae8-c20d-0917-e2c4-bb7973237192
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-834ff4b6-ed32-2599-3cfe-fa50853162e5
+                host: 192-222-54-190
+                memory:
+                    total: "1902330626048"
+                os: Linux-6.8.0-60-generic-x86_64-with-glibc2.35
+                program: -m scripts.base_train
+                python: CPython 3.10.12
+                root: /home/ubuntu/nanochat
+                startedAt: "2025-11-30T06:07:52.013911Z"
+                writerId: bdy4s799rdf9egwa4tu65bsm5ly3p0yw
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.12
+            "5": 0.21.3
+            "12": 0.21.3
+            "13": linux-x86_64
+core_metric_every:
+    value: 2000
+core_metric_max_per_task:
+    value: 500
+depth:
+    value: 20
+device_batch_size:
+    value: 32
+device_type:
+    value: ""
+embedding_lr:
+    value: 0.2
+eval_every:
+    value: 250
+eval_tokens:
+    value: 10485760
+final_lr_frac:
+    value: 0
+grad_clip:
+    value: 1
+matrix_lr:
+    value: 0.02
+max_seq_len:
+    value: 2048
+model_tag:
+    value: ""
+num_iterations:
+    value: -1
+resume_from_step:
+    value: -1
+run:
+    value: codingsft
+sample_every:
+    value: 2000
+save_every:
+    value: -1
+target_flops:
+    value: -1
+target_param_data_ratio:
+    value: 20
+total_batch_size:
+    value: 524288
+unembedding_lr:
+    value: 0.004
+warmdown_ratio:
+    value: 0.2
+warmup_ratio:
+    value: 0
+weight_decay:
+    value: 0

@@ -1,0 +1,1012 @@
+2025-11-30 09:31:31,512 - nanochat.checkpoint_manager - [32m[1mINFO[0m - No model tag provided, guessing model tag: d20
+2025-11-30 09:31:31,512 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/ubuntu/.cache/nanochat/mid_checkpoints/d20 with step 809
+2025-11-30 09:31:32,829 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 2048, 'vocab_size': 65536, 'n_layer': 20, 'n_head': 10, 'n_kv_head': 10, 'n_embd': 1280}
+2025-11-30 09:31:33,112 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:33,122 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/allenai/ai2_arc/210d026faf9955653af8916fad021475a3f00453/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,171 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:33,303 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/allenai/ai2_arc/allenai/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:33,359 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/allenai/ai2_arc/revision/210d026faf9955653af8916fad021475a3f00453 "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,408 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:33,545 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=allenai/ai2_arc "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,597 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,650 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,704 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/dataset_infos.json "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:33,757 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453/ARC-Easy?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,814 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:33,824 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/allenai/ai2_arc/210d026faf9955653af8916fad021475a3f00453/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:33,874 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:33,918 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/allenai/ai2_arc/allenai/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:33,973 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,033 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=allenai/ai2_arc "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,085 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/dataset_infos.json "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,140 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/gsm8k/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:34,149 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/openai/gsm8k/e53f048856ff4f594e959d75785d2c2d37b678ee/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,197 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/gsm8k/resolve/e53f048856ff4f594e959d75785d2c2d37b678ee/gsm8k.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,240 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/openai/gsm8k/openai/gsm8k.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,294 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/gsm8k/revision/e53f048856ff4f594e959d75785d2c2d37b678ee "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,346 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/gsm8k/resolve/e53f048856ff4f594e959d75785d2c2d37b678ee/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,408 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=openai/gsm8k "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,469 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/gsm8k/tree/e53f048856ff4f594e959d75785d2c2d37b678ee/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,615 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/gsm8k/tree/e53f048856ff4f594e959d75785d2c2d37b678ee?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,694 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/gsm8k/revision/e53f048856ff4f594e959d75785d2c2d37b678ee "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,744 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/gsm8k/resolve/e53f048856ff4f594e959d75785d2c2d37b678ee/dataset_infos.json "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,799 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:34,809 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/HuggingFaceTB/smol-smoltalk/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:34,885 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/smol-smoltalk.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:34,934 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/HuggingFaceTB/smol-smoltalk/HuggingFaceTB/smol-smoltalk.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:35,049 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/revision/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,097 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:35,156 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=HuggingFaceTB/smol-smoltalk "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,209 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/tree/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/data?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,276 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/tree/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,326 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/revision/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,377 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/dataset_infos.json "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:35,672 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:35,683 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/newfacade/LeetCodeDataset/215604aeed660029df7de2fea5a4d7b6ed476a08/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,730 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:35,774 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/newfacade/LeetCodeDataset/newfacade/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:35,824 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/revision/215604aeed660029df7de2fea5a4d7b6ed476a08 "HTTP/1.1 200 OK"
+2025-11-30 09:31:35,872 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:36,005 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=newfacade/LeetCodeDataset "HTTP/1.1 200 OK"
+2025-11-30 09:31:36,066 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08/data?recursive=true&expand=false "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:36,118 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:31:36,189 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/revision/215604aeed660029df7de2fea5a4d7b6ed476a08 "HTTP/1.1 200 OK"
+2025-11-30 09:31:36,242 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/dataset_infos.json "HTTP/1.1 404 Not Found"
+Filter: 100%|████████████████████████████████████████████████████████████████████████████████| 2641/2641 [00:00<00:00, 2858.23 examples/s]
+Filter: 100%|████████████████████████████████████████████████████████████████████████████████| 2641/2641 [00:00<00:00, 2803.20 examples/s]
+Filter: 100%|████████████████████████████████████████████████████████████████████████████████| 2641/2641 [00:00<00:00, 2835.73 examples/s]
+2025-11-30 09:31:39,661 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:39,672 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/newfacade/LeetCodeDataset/215604aeed660029df7de2fea5a4d7b6ed476a08/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:39,722 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:39,766 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/newfacade/LeetCodeDataset/newfacade/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:39,818 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:39,891 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=newfacade/LeetCodeDataset "HTTP/1.1 200 OK"
+2025-11-30 09:31:39,941 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08/data?recursive=true&expand=false "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:40,010 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/dataset_infos.json "HTTP/1.1 404 Not Found"
+Filter: 100%|████████████████████████████████████████████████████████████████████████████████| 2641/2641 [00:00<00:00, 2823.88 examples/s]
+2025-11-30 09:31:41,019 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:31:41,029 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/HuggingFaceTB/smol-smoltalk/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:31:41,084 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/smol-smoltalk.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:41,131 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/HuggingFaceTB/smol-smoltalk/HuggingFaceTB/smol-smoltalk.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:41,183 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:31:41,246 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=HuggingFaceTB/smol-smoltalk "HTTP/1.1 200 OK"
+2025-11-30 09:31:41,303 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/dataset_infos.json "HTTP/1.1 404 Not Found"
+Target examples per step: 32
+Device batch size: 4
+Examples per step is device_batch_size * ddp_world_size: 32
+=> Setting grad accum steps: 1
+Scaling the LR for the AdamW parameters ∝1/√(1280/768) = 0.774597
+Muon: Grouping 80 params of shape torch.Size([1280, 1280]), device cuda:0, dtype torch.float32
+Muon: Grouping 20 params of shape torch.Size([1280, 5120]), device cuda:0, dtype torch.float32
+Muon: Grouping 20 params of shape torch.Size([5120, 1280]), device cuda:0, dtype torch.float32
+Step 00000 | Validation loss: 1.008785
+Step 00000/00764 | Training loss: 0.880210| lrm: 1.000000| num_tokens: 14,028
+Step 00001/00764 | Training loss: 0.898889| lrm: 0.998691| num_tokens: 11,436
+Step 00002/00764 | Training loss: 0.758333| lrm: 0.997382| num_tokens: 11,094
+Step 00003/00764 | Training loss: 0.974846| lrm: 0.996073| num_tokens: 12,801
+Step 00004/00764 | Training loss: 1.067183| lrm: 0.994764| num_tokens: 12,844
+Step 00005/00764 | Training loss: 0.971060| lrm: 0.993455| num_tokens: 7,879
+Step 00006/00764 | Training loss: 0.730259| lrm: 0.992147| num_tokens: 9,260
+Step 00007/00764 | Training loss: 0.536513| lrm: 0.990838| num_tokens: 9,634
+Step 00008/00764 | Training loss: 0.831994| lrm: 0.989529| num_tokens: 6,766
+Step 00009/00764 | Training loss: 0.686170| lrm: 0.988220| num_tokens: 12,448
+Step 00010/00764 | Training loss: 0.840125| lrm: 0.986911| num_tokens: 12,311
+Step 00011/00764 | Training loss: 0.572266| lrm: 0.985602| num_tokens: 8,869
+Step 00012/00764 | Training loss: 0.689187| lrm: 0.984293| num_tokens: 11,187
+Step 00013/00764 | Training loss: 0.923525| lrm: 0.982984| num_tokens: 7,702
+Step 00014/00764 | Training loss: 0.644189| lrm: 0.981675| num_tokens: 14,521
+Step 00015/00764 | Training loss: 0.463380| lrm: 0.980366| num_tokens: 8,507
+Step 00016/00764 | Training loss: 0.828354| lrm: 0.979058| num_tokens: 11,703
+Step 00017/00764 | Training loss: 0.844452| lrm: 0.977749| num_tokens: 13,623
+Step 00018/00764 | Training loss: 0.659697| lrm: 0.976440| num_tokens: 10,846
+Step 00019/00764 | Training loss: 0.317859| lrm: 0.975131| num_tokens: 8,796
+Step 00020/00764 | Training loss: 0.912095| lrm: 0.973822| num_tokens: 15,132
+Step 00021/00764 | Training loss: 0.534802| lrm: 0.972513| num_tokens: 5,780
+Step 00022/00764 | Training loss: 0.950764| lrm: 0.971204| num_tokens: 14,114
+Step 00023/00764 | Training loss: 0.333169| lrm: 0.969895| num_tokens: 10,326
+Step 00024/00764 | Training loss: 0.760615| lrm: 0.968586| num_tokens: 7,748
+Step 00025/00764 | Training loss: 0.271624| lrm: 0.967277| num_tokens: 12,794
+Step 00026/00764 | Training loss: 0.745199| lrm: 0.965969| num_tokens: 9,607
+Step 00027/00764 | Training loss: 1.063910| lrm: 0.964660| num_tokens: 8,264
+Step 00028/00764 | Training loss: 0.836837| lrm: 0.963351| num_tokens: 11,226
+Step 00029/00764 | Training loss: 0.638387| lrm: 0.962042| num_tokens: 10,198
+Step 00030/00764 | Training loss: 0.589172| lrm: 0.960733| num_tokens: 11,382
+Step 00031/00764 | Training loss: 0.676241| lrm: 0.959424| num_tokens: 12,333
+Step 00032/00764 | Training loss: 0.691071| lrm: 0.958115| num_tokens: 11,169
+Step 00033/00764 | Training loss: 0.708507| lrm: 0.956806| num_tokens: 11,092
+Step 00034/00764 | Training loss: 0.593847| lrm: 0.955497| num_tokens: 9,068
+Step 00035/00764 | Training loss: 0.965115| lrm: 0.954188| num_tokens: 12,303
+Step 00036/00764 | Training loss: 0.862877| lrm: 0.952880| num_tokens: 12,844
+Step 00037/00764 | Training loss: 0.926335| lrm: 0.951571| num_tokens: 11,456
+Step 00038/00764 | Training loss: 0.749011| lrm: 0.950262| num_tokens: 10,952
+Step 00039/00764 | Training loss: 0.879531| lrm: 0.948953| num_tokens: 6,895
+Step 00040/00764 | Training loss: 1.114702| lrm: 0.947644| num_tokens: 6,732
+Step 00041/00764 | Training loss: 0.533464| lrm: 0.946335| num_tokens: 12,422
+Step 00042/00764 | Training loss: 0.513547| lrm: 0.945026| num_tokens: 10,589
+Step 00043/00764 | Training loss: 0.926035| lrm: 0.943717| num_tokens: 9,055
+Step 00044/00764 | Training loss: 1.034955| lrm: 0.942408| num_tokens: 12,703
+Step 00045/00764 | Training loss: 0.623516| lrm: 0.941099| num_tokens: 9,655
+Step 00046/00764 | Training loss: 0.995504| lrm: 0.939791| num_tokens: 8,922
+Step 00047/00764 | Training loss: 0.573161| lrm: 0.938482| num_tokens: 10,596
+Step 00048/00764 | Training loss: 0.772233| lrm: 0.937173| num_tokens: 10,242
+Step 00049/00764 | Training loss: 0.464582| lrm: 0.935864| num_tokens: 10,213
+Step 00050/00764 | Training loss: 0.764118| lrm: 0.934555| num_tokens: 7,649
+Step 00051/00764 | Training loss: 0.869037| lrm: 0.933246| num_tokens: 9,090
+Step 00052/00764 | Training loss: 1.187691| lrm: 0.931937| num_tokens: 10,089
+Step 00053/00764 | Training loss: 0.435449| lrm: 0.930628| num_tokens: 11,257
+Step 00054/00764 | Training loss: 1.189940| lrm: 0.929319| num_tokens: 11,221
+Step 00055/00764 | Training loss: 0.714919| lrm: 0.928010| num_tokens: 8,246
+Step 00056/00764 | Training loss: 0.767986| lrm: 0.926702| num_tokens: 13,945
+Step 00057/00764 | Training loss: 0.734021| lrm: 0.925393| num_tokens: 11,606
+Step 00058/00764 | Training loss: 1.007436| lrm: 0.924084| num_tokens: 10,508
+Step 00059/00764 | Training loss: 0.625499| lrm: 0.922775| num_tokens: 10,932
+Step 00060/00764 | Training loss: 0.847268| lrm: 0.921466| num_tokens: 8,965
+Step 00061/00764 | Training loss: 0.685501| lrm: 0.920157| num_tokens: 10,309
+Step 00062/00764 | Training loss: 1.109298| lrm: 0.918848| num_tokens: 8,680
+Step 00063/00764 | Training loss: 0.689694| lrm: 0.917539| num_tokens: 10,474
+Step 00064/00764 | Training loss: 1.101795| lrm: 0.916230| num_tokens: 9,051
+Step 00065/00764 | Training loss: 0.689413| lrm: 0.914921| num_tokens: 10,541
+Step 00066/00764 | Training loss: 0.702807| lrm: 0.913613| num_tokens: 11,082
+Step 00067/00764 | Training loss: 0.572869| lrm: 0.912304| num_tokens: 11,245
+Step 00068/00764 | Training loss: 0.978466| lrm: 0.910995| num_tokens: 12,294
+Step 00069/00764 | Training loss: 1.036810| lrm: 0.909686| num_tokens: 8,617
+Step 00070/00764 | Training loss: 1.103818| lrm: 0.908377| num_tokens: 11,215
+Step 00071/00764 | Training loss: 0.690814| lrm: 0.907068| num_tokens: 8,768
+Step 00072/00764 | Training loss: 0.965486| lrm: 0.905759| num_tokens: 12,447
+Step 00073/00764 | Training loss: 0.667295| lrm: 0.904450| num_tokens: 10,452
+Step 00074/00764 | Training loss: 0.695149| lrm: 0.903141| num_tokens: 10,892
+Step 00075/00764 | Training loss: 1.030277| lrm: 0.901832| num_tokens: 11,591
+Step 00076/00764 | Training loss: 0.716201| lrm: 0.900524| num_tokens: 6,892
+Step 00077/00764 | Training loss: 0.849841| lrm: 0.899215| num_tokens: 14,130
+Step 00078/00764 | Training loss: 0.719360| lrm: 0.897906| num_tokens: 10,899
+Step 00079/00764 | Training loss: 0.555612| lrm: 0.896597| num_tokens: 8,861
+Step 00080/00764 | Training loss: 0.777271| lrm: 0.895288| num_tokens: 11,518
+Step 00081/00764 | Training loss: 0.810808| lrm: 0.893979| num_tokens: 10,801
+Step 00082/00764 | Training loss: 1.167777| lrm: 0.892670| num_tokens: 10,457
+Step 00083/00764 | Training loss: 0.655988| lrm: 0.891361| num_tokens: 16,434
+Step 00084/00764 | Training loss: 0.641378| lrm: 0.890052| num_tokens: 9,771
+Step 00085/00764 | Training loss: 0.948802| lrm: 0.888743| num_tokens: 11,416
+Step 00086/00764 | Training loss: 0.635743| lrm: 0.887435| num_tokens: 14,900
+Step 00087/00764 | Training loss: 0.791788| lrm: 0.886126| num_tokens: 9,413
+Step 00088/00764 | Training loss: 0.859222| lrm: 0.884817| num_tokens: 12,571
+Step 00089/00764 | Training loss: 0.528998| lrm: 0.883508| num_tokens: 13,419
+Step 00090/00764 | Training loss: 1.114496| lrm: 0.882199| num_tokens: 11,473
+Step 00091/00764 | Training loss: 0.349319| lrm: 0.880890| num_tokens: 13,068
+Step 00092/00764 | Training loss: 0.889909| lrm: 0.879581| num_tokens: 12,563
+Step 00093/00764 | Training loss: 0.883439| lrm: 0.878272| num_tokens: 12,271
+Step 00094/00764 | Training loss: 0.819025| lrm: 0.876963| num_tokens: 11,790
+Step 00095/00764 | Training loss: 0.735297| lrm: 0.875654| num_tokens: 8,993
+Step 00096/00764 | Training loss: 0.893507| lrm: 0.874346| num_tokens: 14,486
+Step 00097/00764 | Training loss: 0.671933| lrm: 0.873037| num_tokens: 12,103
+Step 00098/00764 | Training loss: 0.861547| lrm: 0.871728| num_tokens: 11,195
+Step 00099/00764 | Training loss: 0.830659| lrm: 0.870419| num_tokens: 10,779
+Step 00100 | Validation loss: 1.012976
+Step 00100/00764 | Training loss: 0.870407| lrm: 0.869110| num_tokens: 9,243
+Step 00101/00764 | Training loss: 0.782497| lrm: 0.867801| num_tokens: 10,150
+Step 00102/00764 | Training loss: 0.934221| lrm: 0.866492| num_tokens: 9,196
+Step 00103/00764 | Training loss: 0.486323| lrm: 0.865183| num_tokens: 11,528
+Step 00104/00764 | Training loss: 0.987253| lrm: 0.863874| num_tokens: 8,534
+Step 00105/00764 | Training loss: 0.676700| lrm: 0.862565| num_tokens: 13,481
+Step 00106/00764 | Training loss: 0.806173| lrm: 0.861257| num_tokens: 11,107
+Step 00107/00764 | Training loss: 0.790344| lrm: 0.859948| num_tokens: 14,388
+Step 00108/00764 | Training loss: 0.777817| lrm: 0.858639| num_tokens: 11,931
+Step 00109/00764 | Training loss: 0.934193| lrm: 0.857330| num_tokens: 11,963
+Step 00110/00764 | Training loss: 0.734890| lrm: 0.856021| num_tokens: 19,340
+Step 00111/00764 | Training loss: 0.942338| lrm: 0.854712| num_tokens: 11,945
+Step 00112/00764 | Training loss: 0.655599| lrm: 0.853403| num_tokens: 5,424
+Step 00113/00764 | Training loss: 0.564144| lrm: 0.852094| num_tokens: 13,478
+Step 00114/00764 | Training loss: 1.003275| lrm: 0.850785| num_tokens: 12,477
+Step 00115/00764 | Training loss: 1.222538| lrm: 0.849476| num_tokens: 9,661
+Step 00116/00764 | Training loss: 0.942087| lrm: 0.848168| num_tokens: 11,191
+Step 00117/00764 | Training loss: 0.741019| lrm: 0.846859| num_tokens: 11,772
+Step 00118/00764 | Training loss: 0.893619| lrm: 0.845550| num_tokens: 10,674
+Step 00119/00764 | Training loss: 0.993954| lrm: 0.844241| num_tokens: 9,523
+Step 00120/00764 | Training loss: 0.655705| lrm: 0.842932| num_tokens: 15,828
+Step 00121/00764 | Training loss: 0.591907| lrm: 0.841623| num_tokens: 12,956
+Step 00122/00764 | Training loss: 1.066633| lrm: 0.840314| num_tokens: 13,764
+Step 00123/00764 | Training loss: 0.709870| lrm: 0.839005| num_tokens: 10,563
+Step 00124/00764 | Training loss: 0.563009| lrm: 0.837696| num_tokens: 9,424
+Step 00125/00764 | Training loss: 1.087376| lrm: 0.836387| num_tokens: 6,886
+Step 00126/00764 | Training loss: 0.938372| lrm: 0.835079| num_tokens: 11,941
+Step 00127/00764 | Training loss: 0.555202| lrm: 0.833770| num_tokens: 13,948
+Step 00128/00764 | Training loss: 0.924958| lrm: 0.832461| num_tokens: 12,119
+Step 00129/00764 | Training loss: 0.733902| lrm: 0.831152| num_tokens: 7,584
+Step 00130/00764 | Training loss: 0.270596| lrm: 0.829843| num_tokens: 8,770
+Step 00131/00764 | Training loss: 0.612152| lrm: 0.828534| num_tokens: 9,483
+Step 00132/00764 | Training loss: 0.451316| lrm: 0.827225| num_tokens: 11,182
+Step 00133/00764 | Training loss: 1.112227| lrm: 0.825916| num_tokens: 13,706
+Step 00134/00764 | Training loss: 0.719050| lrm: 0.824607| num_tokens: 14,345
+Step 00135/00764 | Training loss: 0.598019| lrm: 0.823298| num_tokens: 9,763
+Step 00136/00764 | Training loss: 0.893804| lrm: 0.821990| num_tokens: 11,275
+Step 00137/00764 | Training loss: 1.129754| lrm: 0.820681| num_tokens: 10,515
+Step 00138/00764 | Training loss: 0.951457| lrm: 0.819372| num_tokens: 11,181
+Step 00139/00764 | Training loss: 0.980655| lrm: 0.818063| num_tokens: 10,711
+Step 00140/00764 | Training loss: 0.797235| lrm: 0.816754| num_tokens: 12,669
+Step 00141/00764 | Training loss: 0.674863| lrm: 0.815445| num_tokens: 8,700
+Step 00142/00764 | Training loss: 1.043381| lrm: 0.814136| num_tokens: 11,585
+Step 00143/00764 | Training loss: 0.476274| lrm: 0.812827| num_tokens: 5,835
+Step 00144/00764 | Training loss: 0.883789| lrm: 0.811518| num_tokens: 8,267
+Step 00145/00764 | Training loss: 0.714302| lrm: 0.810209| num_tokens: 10,209
+Step 00146/00764 | Training loss: 0.677760| lrm: 0.808901| num_tokens: 9,495
+Step 00147/00764 | Training loss: 0.759706| lrm: 0.807592| num_tokens: 6,317
+Step 00148/00764 | Training loss: 0.540794| lrm: 0.806283| num_tokens: 14,552
+Step 00149/00764 | Training loss: 0.971994| lrm: 0.804974| num_tokens: 12,604
+Step 00150/00764 | Training loss: 1.327111| lrm: 0.803665| num_tokens: 10,412
+Step 00151/00764 | Training loss: 0.711093| lrm: 0.802356| num_tokens: 11,494
+Step 00152/00764 | Training loss: 1.062013| lrm: 0.801047| num_tokens: 8,197
+Step 00153/00764 | Training loss: 1.111814| lrm: 0.799738| num_tokens: 12,777
+Step 00154/00764 | Training loss: 0.393219| lrm: 0.798429| num_tokens: 12,018
+Step 00155/00764 | Training loss: 1.089336| lrm: 0.797120| num_tokens: 11,387
+Step 00156/00764 | Training loss: 0.661071| lrm: 0.795812| num_tokens: 10,513
+Step 00157/00764 | Training loss: 1.116951| lrm: 0.794503| num_tokens: 9,705
+Step 00158/00764 | Training loss: 1.013216| lrm: 0.793194| num_tokens: 11,766
+Step 00159/00764 | Training loss: 0.891632| lrm: 0.791885| num_tokens: 12,221
+Step 00160/00764 | Training loss: 0.642618| lrm: 0.790576| num_tokens: 9,013
+Step 00161/00764 | Training loss: 0.860180| lrm: 0.789267| num_tokens: 10,502
+Step 00162/00764 | Training loss: 0.539899| lrm: 0.787958| num_tokens: 13,962
+Step 00163/00764 | Training loss: 0.945222| lrm: 0.786649| num_tokens: 13,788
+Step 00164/00764 | Training loss: 0.700063| lrm: 0.785340| num_tokens: 13,130
+Step 00165/00764 | Training loss: 0.659765| lrm: 0.784031| num_tokens: 8,471
+Step 00166/00764 | Training loss: 1.196453| lrm: 0.782723| num_tokens: 10,073
+Step 00167/00764 | Training loss: 0.971281| lrm: 0.781414| num_tokens: 12,552
+Step 00168/00764 | Training loss: 0.563797| lrm: 0.780105| num_tokens: 10,488
+Step 00169/00764 | Training loss: 0.755516| lrm: 0.778796| num_tokens: 11,141
+Step 00170/00764 | Training loss: 0.655969| lrm: 0.777487| num_tokens: 10,149
+Step 00171/00764 | Training loss: 0.850334| lrm: 0.776178| num_tokens: 13,512
+Step 00172/00764 | Training loss: 0.711717| lrm: 0.774869| num_tokens: 12,669
+Step 00173/00764 | Training loss: 0.577491| lrm: 0.773560| num_tokens: 9,514
+Step 00174/00764 | Training loss: 0.883398| lrm: 0.772251| num_tokens: 12,220
+Step 00175/00764 | Training loss: 0.680816| lrm: 0.770942| num_tokens: 11,784
+Step 00176/00764 | Training loss: 0.572358| lrm: 0.769634| num_tokens: 14,643
+Step 00177/00764 | Training loss: 0.861764| lrm: 0.768325| num_tokens: 13,678
+Step 00178/00764 | Training loss: 1.107961| lrm: 0.767016| num_tokens: 12,183
+Step 00179/00764 | Training loss: 0.437929| lrm: 0.765707| num_tokens: 12,135
+Step 00180/00764 | Training loss: 0.781919| lrm: 0.764398| num_tokens: 12,529
+Step 00181/00764 | Training loss: 0.770723| lrm: 0.763089| num_tokens: 11,568
+Step 00182/00764 | Training loss: 0.932403| lrm: 0.761780| num_tokens: 11,015
+Step 00183/00764 | Training loss: 0.854072| lrm: 0.760471| num_tokens: 12,127
+Step 00184/00764 | Training loss: 0.798006| lrm: 0.759162| num_tokens: 11,364
+Step 00185/00764 | Training loss: 0.795742| lrm: 0.757853| num_tokens: 12,658
+Step 00186/00764 | Training loss: 0.524734| lrm: 0.756545| num_tokens: 10,069
+Step 00187/00764 | Training loss: 0.440519| lrm: 0.755236| num_tokens: 11,964
+Step 00188/00764 | Training loss: 0.971309| lrm: 0.753927| num_tokens: 9,735
+Step 00189/00764 | Training loss: 0.881171| lrm: 0.752618| num_tokens: 14,278
+Step 00190/00764 | Training loss: 1.314168| lrm: 0.751309| num_tokens: 14,571
+Step 00191/00764 | Training loss: 1.281795| lrm: 0.750000| num_tokens: 14,094
+Step 00192/00764 | Training loss: 0.941113| lrm: 0.748691| num_tokens: 9,368
+Step 00193/00764 | Training loss: 0.621087| lrm: 0.747382| num_tokens: 14,387
+Step 00194/00764 | Training loss: 0.475202| lrm: 0.746073| num_tokens: 14,168
+Step 00195/00764 | Training loss: 1.013123| lrm: 0.744764| num_tokens: 5,602
+Step 00196/00764 | Training loss: 0.530849| lrm: 0.743455| num_tokens: 10,297
+Step 00197/00764 | Training loss: 0.942360| lrm: 0.742147| num_tokens: 12,623
+Step 00198/00764 | Training loss: 0.852534| lrm: 0.740838| num_tokens: 12,669
+Step 00199/00764 | Training loss: 1.012792| lrm: 0.739529| num_tokens: 12,490
+Step 00200 | Validation loss: 1.012417
+2025-11-30 09:32:26,576 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:32:26,587 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/cais/mmlu/c30699e8356da336a370243923dbaf21066bb9fe/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:32:26,636 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:26,775 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/cais/mmlu/cais/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:27,253 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/cais/mmlu/revision/c30699e8356da336a370243923dbaf21066bb9fe "HTTP/1.1 200 OK"
+2025-11-30 09:32:27,313 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:27,426 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=cais/mmlu "HTTP/1.1 200 OK"
+2025-11-30 09:32:27,481 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe/abstract_algebra?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:32:27,536 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:32:27,601 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe/all?recursive=true&expand=false "HTTP/1.1 200 OK"
+Final: 58/200 (29.00%)
+2025-11-30 09:32:27,854 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:32:27,864 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/allenai/ai2_arc/210d026faf9955653af8916fad021475a3f00453/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:32:27,924 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:27,969 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/allenai/ai2_arc/allenai/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:28,023 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:28,085 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=allenai/ai2_arc "HTTP/1.1 200 OK"
+2025-11-30 09:32:28,139 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/dataset_infos.json "HTTP/1.1 404 Not Found"
+Final: 71/200 (35.50%)
+2025-11-30 09:32:28,292 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:32:28,302 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/newfacade/LeetCodeDataset/215604aeed660029df7de2fea5a4d7b6ed476a08/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:32:28,351 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:28,394 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/newfacade/LeetCodeDataset/newfacade/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:28,458 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:28,964 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=newfacade/LeetCodeDataset "HTTP/1.1 200 OK"
+2025-11-30 09:32:29,016 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08/data?recursive=true&expand=false "HTTP/1.1 404 Not Found"
+2025-11-30 09:32:29,079 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 0/15 (0.00%)
+==================================================
+Final: 0/119 (0.00%)
+2025-11-30 09:33:27,861 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:33:27,872 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/openai/openai_humaneval/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:33:27,922 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:33:28,091 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/openai/openai_humaneval/openai/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:33:28,144 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/openai_humaneval/revision/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544 "HTTP/1.1 200 OK"
+2025-11-30 09:33:28,196 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:33:28,322 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=openai/openai_humaneval "HTTP/1.1 200 OK"
+2025-11-30 09:33:28,395 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/openai_humaneval/tree/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:33:28,446 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/openai_humaneval/tree/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-30 09:33:28,496 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/openai/openai_humaneval/revision/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544 "HTTP/1.1 200 OK"
+2025-11-30 09:33:28,547 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 2/21 (9.52%))
+==================================================
+Final: 14/164 (8.54%)
+Step 00200 | mmlu_acc: 0.290000, arc_easy_acc: 0.355000, leetcode_pass@1: 0.000000, humaneval_pass@1: 0.085366
+Step 00200/00764 | Training loss: 1.148897| lrm: 0.738220| num_tokens: 11,385
+Step 00201/00764 | Training loss: 0.475575| lrm: 0.736911| num_tokens: 12,165
+Step 00202/00764 | Training loss: 0.821874| lrm: 0.735602| num_tokens: 11,453
+Step 00203/00764 | Training loss: 0.795001| lrm: 0.734293| num_tokens: 10,093
+Step 00204/00764 | Training loss: 0.900430| lrm: 0.732984| num_tokens: 7,669
+Step 00205/00764 | Training loss: 0.625635| lrm: 0.731675| num_tokens: 7,207
+Step 00206/00764 | Training loss: 1.077008| lrm: 0.730366| num_tokens: 12,419
+Step 00207/00764 | Training loss: 1.036563| lrm: 0.729058| num_tokens: 14,914
+Step 00208/00764 | Training loss: 0.837363| lrm: 0.727749| num_tokens: 13,401
+Step 00209/00764 | Training loss: 0.484960| lrm: 0.726440| num_tokens: 9,016
+Step 00210/00764 | Training loss: 0.914915| lrm: 0.725131| num_tokens: 13,719
+Step 00211/00764 | Training loss: 0.654556| lrm: 0.723822| num_tokens: 12,220
+Step 00212/00764 | Training loss: 0.823080| lrm: 0.722513| num_tokens: 8,543
+Step 00213/00764 | Training loss: 1.085753| lrm: 0.721204| num_tokens: 11,297
+Step 00214/00764 | Training loss: 0.948035| lrm: 0.719895| num_tokens: 9,205
+Step 00215/00764 | Training loss: 1.095495| lrm: 0.718586| num_tokens: 15,220
+Step 00216/00764 | Training loss: 0.484091| lrm: 0.717277| num_tokens: 11,376
+Step 00217/00764 | Training loss: 0.935730| lrm: 0.715969| num_tokens: 10,460
+Step 00218/00764 | Training loss: 0.699741| lrm: 0.714660| num_tokens: 15,484
+Step 00219/00764 | Training loss: 1.068195| lrm: 0.713351| num_tokens: 10,518
+Step 00220/00764 | Training loss: 0.859913| lrm: 0.712042| num_tokens: 8,973
+Step 00221/00764 | Training loss: 1.088129| lrm: 0.710733| num_tokens: 10,331
+Step 00222/00764 | Training loss: 0.769161| lrm: 0.709424| num_tokens: 12,471
+Step 00223/00764 | Training loss: 0.903456| lrm: 0.708115| num_tokens: 9,585
+Step 00224/00764 | Training loss: 0.624886| lrm: 0.706806| num_tokens: 8,857
+Step 00225/00764 | Training loss: 0.487670| lrm: 0.705497| num_tokens: 11,689
+Step 00226/00764 | Training loss: 0.881879| lrm: 0.704188| num_tokens: 10,850
+Step 00227/00764 | Training loss: 0.733940| lrm: 0.702880| num_tokens: 13,352
+Step 00228/00764 | Training loss: 0.553922| lrm: 0.701571| num_tokens: 8,735
+Step 00229/00764 | Training loss: 0.941623| lrm: 0.700262| num_tokens: 9,294
+Step 00230/00764 | Training loss: 0.889912| lrm: 0.698953| num_tokens: 10,861
+Step 00231/00764 | Training loss: 1.167485| lrm: 0.697644| num_tokens: 12,263
+Step 00232/00764 | Training loss: 1.076127| lrm: 0.696335| num_tokens: 8,895
+Step 00233/00764 | Training loss: 1.105410| lrm: 0.695026| num_tokens: 10,051
+Step 00234/00764 | Training loss: 0.998860| lrm: 0.693717| num_tokens: 10,598
+Step 00235/00764 | Training loss: 0.575897| lrm: 0.692408| num_tokens: 9,900
+Step 00236/00764 | Training loss: 0.760670| lrm: 0.691099| num_tokens: 10,880
+Step 00237/00764 | Training loss: 0.647762| lrm: 0.689791| num_tokens: 11,280
+Step 00238/00764 | Training loss: 0.746082| lrm: 0.688482| num_tokens: 8,180
+Step 00239/00764 | Training loss: 0.659973| lrm: 0.687173| num_tokens: 11,526
+Step 00240/00764 | Training loss: 0.628525| lrm: 0.685864| num_tokens: 8,137
+Step 00241/00764 | Training loss: 1.076600| lrm: 0.684555| num_tokens: 12,529
+Step 00242/00764 | Training loss: 0.932346| lrm: 0.683246| num_tokens: 12,021
+Step 00243/00764 | Training loss: 1.092093| lrm: 0.681937| num_tokens: 7,997
+Step 00244/00764 | Training loss: 0.912753| lrm: 0.680628| num_tokens: 9,842
+Step 00245/00764 | Training loss: 0.635078| lrm: 0.679319| num_tokens: 9,215
+Step 00246/00764 | Training loss: 0.771174| lrm: 0.678010| num_tokens: 10,887
+Step 00247/00764 | Training loss: 0.653991| lrm: 0.676702| num_tokens: 16,599
+Step 00248/00764 | Training loss: 0.614541| lrm: 0.675393| num_tokens: 12,330
+Step 00249/00764 | Training loss: 0.916369| lrm: 0.674084| num_tokens: 16,099
+Step 00250/00764 | Training loss: 0.845739| lrm: 0.672775| num_tokens: 10,164
+Step 00251/00764 | Training loss: 0.730810| lrm: 0.671466| num_tokens: 12,620
+Step 00252/00764 | Training loss: 0.740622| lrm: 0.670157| num_tokens: 12,530
+Step 00253/00764 | Training loss: 0.747193| lrm: 0.668848| num_tokens: 8,933
+Step 00254/00764 | Training loss: 1.302620| lrm: 0.667539| num_tokens: 7,331
+Step 00255/00764 | Training loss: 1.045534| lrm: 0.666230| num_tokens: 9,796
+Step 00256/00764 | Training loss: 0.659771| lrm: 0.664921| num_tokens: 6,500
+Step 00257/00764 | Training loss: 0.946047| lrm: 0.663613| num_tokens: 9,771
+Step 00258/00764 | Training loss: 0.900227| lrm: 0.662304| num_tokens: 12,665
+Step 00259/00764 | Training loss: 0.432060| lrm: 0.660995| num_tokens: 9,104
+Step 00260/00764 | Training loss: 0.899920| lrm: 0.659686| num_tokens: 11,228
+Step 00261/00764 | Training loss: 0.572558| lrm: 0.658377| num_tokens: 9,596
+Step 00262/00764 | Training loss: 1.167769| lrm: 0.657068| num_tokens: 14,318
+Step 00263/00764 | Training loss: 0.360063| lrm: 0.655759| num_tokens: 11,310
+Step 00264/00764 | Training loss: 0.254305| lrm: 0.654450| num_tokens: 10,831
+Step 00265/00764 | Training loss: 0.665728| lrm: 0.653141| num_tokens: 12,602
+Step 00266/00764 | Training loss: 0.924203| lrm: 0.651832| num_tokens: 11,224
+Step 00267/00764 | Training loss: 0.888853| lrm: 0.650524| num_tokens: 11,465
+Step 00268/00764 | Training loss: 0.507462| lrm: 0.649215| num_tokens: 10,352
+Step 00269/00764 | Training loss: 1.101792| lrm: 0.647906| num_tokens: 10,396
+Step 00270/00764 | Training loss: 0.636984| lrm: 0.646597| num_tokens: 8,562
+Step 00271/00764 | Training loss: 0.919530| lrm: 0.645288| num_tokens: 10,444
+Step 00272/00764 | Training loss: 0.535800| lrm: 0.643979| num_tokens: 8,430
+Step 00273/00764 | Training loss: 0.490859| lrm: 0.642670| num_tokens: 9,772
+Step 00274/00764 | Training loss: 0.627523| lrm: 0.641361| num_tokens: 13,676
+Step 00275/00764 | Training loss: 0.560058| lrm: 0.640052| num_tokens: 13,249
+Step 00276/00764 | Training loss: 0.738801| lrm: 0.638743| num_tokens: 10,952
+Step 00277/00764 | Training loss: 1.117502| lrm: 0.637435| num_tokens: 9,058
+Step 00278/00764 | Training loss: 0.745647| lrm: 0.636126| num_tokens: 10,208
+Step 00279/00764 | Training loss: 1.334118| lrm: 0.634817| num_tokens: 11,856
+Step 00280/00764 | Training loss: 0.968106| lrm: 0.633508| num_tokens: 13,748
+Step 00281/00764 | Training loss: 0.911409| lrm: 0.632199| num_tokens: 8,316
+Step 00282/00764 | Training loss: 0.737906| lrm: 0.630890| num_tokens: 7,455
+Step 00283/00764 | Training loss: 0.661605| lrm: 0.629581| num_tokens: 8,829
+Step 00284/00764 | Training loss: 1.182225| lrm: 0.628272| num_tokens: 13,734
+Step 00285/00764 | Training loss: 0.647568| lrm: 0.626963| num_tokens: 11,436
+Step 00286/00764 | Training loss: 0.596350| lrm: 0.625654| num_tokens: 11,446
+Step 00287/00764 | Training loss: 0.482410| lrm: 0.624346| num_tokens: 9,335
+Step 00288/00764 | Training loss: 0.717120| lrm: 0.623037| num_tokens: 8,377
+Step 00289/00764 | Training loss: 0.694907| lrm: 0.621728| num_tokens: 12,897
+Step 00290/00764 | Training loss: 0.809272| lrm: 0.620419| num_tokens: 9,861
+Step 00291/00764 | Training loss: 0.669800| lrm: 0.619110| num_tokens: 12,065
+Step 00292/00764 | Training loss: 0.681672| lrm: 0.617801| num_tokens: 10,577
+Step 00293/00764 | Training loss: 0.815306| lrm: 0.616492| num_tokens: 11,508
+Step 00294/00764 | Training loss: 0.561128| lrm: 0.615183| num_tokens: 7,839
+Step 00295/00764 | Training loss: 1.091100| lrm: 0.613874| num_tokens: 12,227
+Step 00296/00764 | Training loss: 0.892777| lrm: 0.612565| num_tokens: 15,891
+Step 00297/00764 | Training loss: 0.789968| lrm: 0.611257| num_tokens: 9,707
+Step 00298/00764 | Training loss: 0.752459| lrm: 0.609948| num_tokens: 10,896
+Step 00299/00764 | Training loss: 0.620543| lrm: 0.608639| num_tokens: 12,154
+Step 00300 | Validation loss: 1.012346
+Step 00300/00764 | Training loss: 0.401280| lrm: 0.607330| num_tokens: 10,357
+Step 00301/00764 | Training loss: 0.722922| lrm: 0.606021| num_tokens: 11,797
+Step 00302/00764 | Training loss: 0.615308| lrm: 0.604712| num_tokens: 9,509
+Step 00303/00764 | Training loss: 1.141285| lrm: 0.603403| num_tokens: 10,953
+Step 00304/00764 | Training loss: 0.924532| lrm: 0.602094| num_tokens: 9,474
+Step 00305/00764 | Training loss: 1.238480| lrm: 0.600785| num_tokens: 7,263
+Step 00306/00764 | Training loss: 1.020435| lrm: 0.599476| num_tokens: 11,684
+Step 00307/00764 | Training loss: 0.758499| lrm: 0.598168| num_tokens: 13,805
+Step 00308/00764 | Training loss: 0.415517| lrm: 0.596859| num_tokens: 8,027
+Step 00309/00764 | Training loss: 0.793683| lrm: 0.595550| num_tokens: 14,341
+Step 00310/00764 | Training loss: 1.103566| lrm: 0.594241| num_tokens: 10,383
+Step 00311/00764 | Training loss: 0.667437| lrm: 0.592932| num_tokens: 11,541
+Step 00312/00764 | Training loss: 0.977851| lrm: 0.591623| num_tokens: 10,933
+Step 00313/00764 | Training loss: 1.287174| lrm: 0.590314| num_tokens: 8,871
+Step 00314/00764 | Training loss: 0.691392| lrm: 0.589005| num_tokens: 11,820
+Step 00315/00764 | Training loss: 0.535586| lrm: 0.587696| num_tokens: 11,752
+Step 00316/00764 | Training loss: 1.023875| lrm: 0.586387| num_tokens: 15,221
+Step 00317/00764 | Training loss: 1.135833| lrm: 0.585079| num_tokens: 11,208
+Step 00318/00764 | Training loss: 0.870475| lrm: 0.583770| num_tokens: 12,777
+Step 00319/00764 | Training loss: 0.984830| lrm: 0.582461| num_tokens: 13,394
+Step 00320/00764 | Training loss: 1.243070| lrm: 0.581152| num_tokens: 9,961
+Step 00321/00764 | Training loss: 0.739998| lrm: 0.579843| num_tokens: 10,144
+Step 00322/00764 | Training loss: 0.708137| lrm: 0.578534| num_tokens: 8,680
+Step 00323/00764 | Training loss: 1.220044| lrm: 0.577225| num_tokens: 11,245
+Step 00324/00764 | Training loss: 0.714164| lrm: 0.575916| num_tokens: 13,230
+Step 00325/00764 | Training loss: 0.877346| lrm: 0.574607| num_tokens: 11,417
+Step 00326/00764 | Training loss: 0.852716| lrm: 0.573298| num_tokens: 10,393
+Step 00327/00764 | Training loss: 1.244047| lrm: 0.571990| num_tokens: 13,686
+Step 00328/00764 | Training loss: 0.747681| lrm: 0.570681| num_tokens: 11,269
+Step 00329/00764 | Training loss: 1.206828| lrm: 0.569372| num_tokens: 13,133
+Step 00330/00764 | Training loss: 0.874610| lrm: 0.568063| num_tokens: 14,214
+Step 00331/00764 | Training loss: 0.986232| lrm: 0.566754| num_tokens: 6,892
+Step 00332/00764 | Training loss: 1.026318| lrm: 0.565445| num_tokens: 10,199
+Step 00333/00764 | Training loss: 1.052105| lrm: 0.564136| num_tokens: 10,953
+Step 00334/00764 | Training loss: 1.100115| lrm: 0.562827| num_tokens: 13,427
+Step 00335/00764 | Training loss: 0.592237| lrm: 0.561518| num_tokens: 9,038
+Step 00336/00764 | Training loss: 1.245351| lrm: 0.560209| num_tokens: 11,171
+Step 00337/00764 | Training loss: 1.227354| lrm: 0.558901| num_tokens: 10,181
+Step 00338/00764 | Training loss: 0.730942| lrm: 0.557592| num_tokens: 8,469
+Step 00339/00764 | Training loss: 0.964660| lrm: 0.556283| num_tokens: 14,212
+Step 00340/00764 | Training loss: 0.608715| lrm: 0.554974| num_tokens: 8,979
+Step 00341/00764 | Training loss: 0.691629| lrm: 0.553665| num_tokens: 9,560
+Step 00342/00764 | Training loss: 0.973393| lrm: 0.552356| num_tokens: 11,671
+Step 00343/00764 | Training loss: 1.446295| lrm: 0.551047| num_tokens: 14,174
+Step 00344/00764 | Training loss: 0.775674| lrm: 0.549738| num_tokens: 10,497
+Step 00345/00764 | Training loss: 0.605518| lrm: 0.548429| num_tokens: 8,243
+Step 00346/00764 | Training loss: 1.237811| lrm: 0.547120| num_tokens: 7,949
+Step 00347/00764 | Training loss: 0.778269| lrm: 0.545812| num_tokens: 13,505
+Step 00348/00764 | Training loss: 0.784592| lrm: 0.544503| num_tokens: 10,296
+Step 00349/00764 | Training loss: 0.893781| lrm: 0.543194| num_tokens: 11,233
+Step 00350/00764 | Training loss: 0.705653| lrm: 0.541885| num_tokens: 10,677
+Step 00351/00764 | Training loss: 0.710138| lrm: 0.540576| num_tokens: 11,458
+Step 00352/00764 | Training loss: 0.972713| lrm: 0.539267| num_tokens: 14,173
+Step 00353/00764 | Training loss: 0.809880| lrm: 0.537958| num_tokens: 8,688
+Step 00354/00764 | Training loss: 1.486078| lrm: 0.536649| num_tokens: 6,232
+Step 00355/00764 | Training loss: 0.680851| lrm: 0.535340| num_tokens: 11,334
+Step 00356/00764 | Training loss: 0.941064| lrm: 0.534031| num_tokens: 8,720
+Step 00357/00764 | Training loss: 0.769320| lrm: 0.532723| num_tokens: 13,138
+Step 00358/00764 | Training loss: 1.041943| lrm: 0.531414| num_tokens: 7,970
+Step 00359/00764 | Training loss: 0.949119| lrm: 0.530105| num_tokens: 14,917
+Step 00360/00764 | Training loss: 0.706959| lrm: 0.528796| num_tokens: 10,856
+Step 00361/00764 | Training loss: 0.378142| lrm: 0.527487| num_tokens: 12,034
+Step 00362/00764 | Training loss: 1.149382| lrm: 0.526178| num_tokens: 12,383
+Step 00363/00764 | Training loss: 1.093715| lrm: 0.524869| num_tokens: 11,056
+Step 00364/00764 | Training loss: 0.928087| lrm: 0.523560| num_tokens: 12,535
+Step 00365/00764 | Training loss: 1.108034| lrm: 0.522251| num_tokens: 9,030
+Step 00366/00764 | Training loss: 0.556318| lrm: 0.520942| num_tokens: 9,000
+Step 00367/00764 | Training loss: 0.923314| lrm: 0.519634| num_tokens: 11,719
+Step 00368/00764 | Training loss: 0.424940| lrm: 0.518325| num_tokens: 12,196
+Step 00369/00764 | Training loss: 1.056479| lrm: 0.517016| num_tokens: 14,212
+Step 00370/00764 | Training loss: 1.091213| lrm: 0.515707| num_tokens: 9,388
+Step 00371/00764 | Training loss: 0.667615| lrm: 0.514398| num_tokens: 7,712
+Step 00372/00764 | Training loss: 1.082018| lrm: 0.513089| num_tokens: 11,018
+Step 00373/00764 | Training loss: 0.639465| lrm: 0.511780| num_tokens: 12,954
+Step 00374/00764 | Training loss: 0.761353| lrm: 0.510471| num_tokens: 10,085
+Step 00375/00764 | Training loss: 0.589702| lrm: 0.509162| num_tokens: 14,175
+Step 00376/00764 | Training loss: 0.646266| lrm: 0.507853| num_tokens: 15,425
+Step 00377/00764 | Training loss: 1.065893| lrm: 0.506545| num_tokens: 10,259
+Step 00378/00764 | Training loss: 1.051863| lrm: 0.505236| num_tokens: 12,623
+Step 00379/00764 | Training loss: 0.787782| lrm: 0.503927| num_tokens: 14,480
+Step 00380/00764 | Training loss: 0.872821| lrm: 0.502618| num_tokens: 14,114
+Step 00381/00764 | Training loss: 0.770972| lrm: 0.501309| num_tokens: 12,542
+Step 00382/00764 | Training loss: 0.567648| lrm: 0.500000| num_tokens: 11,644
+Step 00383/00764 | Training loss: 0.803157| lrm: 0.498691| num_tokens: 15,835
+Step 00384/00764 | Training loss: 0.659733| lrm: 0.497382| num_tokens: 12,408
+Step 00385/00764 | Training loss: 0.932389| lrm: 0.496073| num_tokens: 10,098
+Step 00386/00764 | Training loss: 0.715995| lrm: 0.494764| num_tokens: 7,065
+Step 00387/00764 | Training loss: 1.242109| lrm: 0.493455| num_tokens: 12,166
+Step 00388/00764 | Training loss: 0.469088| lrm: 0.492147| num_tokens: 10,867
+Step 00389/00764 | Training loss: 0.833072| lrm: 0.490838| num_tokens: 10,665
+Step 00390/00764 | Training loss: 0.456618| lrm: 0.489529| num_tokens: 9,300
+Step 00391/00764 | Training loss: 0.869067| lrm: 0.488220| num_tokens: 6,858
+Step 00392/00764 | Training loss: 1.028689| lrm: 0.486911| num_tokens: 9,743
+Step 00393/00764 | Training loss: 1.115373| lrm: 0.485602| num_tokens: 10,659
+Step 00394/00764 | Training loss: 0.679841| lrm: 0.484293| num_tokens: 9,514
+Step 00395/00764 | Training loss: 0.935970| lrm: 0.482984| num_tokens: 13,242
+Step 00396/00764 | Training loss: 0.862457| lrm: 0.481675| num_tokens: 7,118
+Step 00397/00764 | Training loss: 0.731054| lrm: 0.480366| num_tokens: 13,815
+Step 00398/00764 | Training loss: 0.934063| lrm: 0.479058| num_tokens: 12,731
+Step 00399/00764 | Training loss: 0.932504| lrm: 0.477749| num_tokens: 10,694
+Step 00400 | Validation loss: 1.012455
+2025-11-30 09:34:50,455 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:34:50,465 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/cais/mmlu/c30699e8356da336a370243923dbaf21066bb9fe/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:34:50,513 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:50,651 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/cais/mmlu/cais/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:50,841 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:50,951 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=cais/mmlu "HTTP/1.1 200 OK"
+Final: 60/200 (30.00%)
+2025-11-30 09:34:51,119 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:34:51,128 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/allenai/ai2_arc/210d026faf9955653af8916fad021475a3f00453/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:34:51,189 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:51,232 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/allenai/ai2_arc/allenai/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:51,287 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:51,410 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=allenai/ai2_arc "HTTP/1.1 200 OK"
+2025-11-30 09:34:51,461 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/dataset_infos.json "HTTP/1.1 404 Not Found"
+Final: 80/200 (40.00%)
+2025-11-30 09:34:51,735 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:34:51,745 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/newfacade/LeetCodeDataset/215604aeed660029df7de2fea5a4d7b6ed476a08/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:34:51,794 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:51,836 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/newfacade/LeetCodeDataset/newfacade/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:51,885 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:52,056 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=newfacade/LeetCodeDataset "HTTP/1.1 200 OK"
+2025-11-30 09:34:52,108 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08/data?recursive=true&expand=false "HTTP/1.1 404 Not Found"
+2025-11-30 09:34:52,178 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 0/15 (0.00%)
+==================================================
+Final: 0/119 (0.00%)
+2025-11-30 09:35:51,556 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:35:51,566 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/openai/openai_humaneval/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:35:51,614 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:35:51,754 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/openai/openai_humaneval/openai/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:35:51,806 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:35:51,936 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=openai/openai_humaneval "HTTP/1.1 200 OK"
+2025-11-30 09:35:51,986 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 3/21 (14.29%)
+==================================================
+Final: 19/164 (11.59%)
+Step 00400 | mmlu_acc: 0.300000, arc_easy_acc: 0.400000, leetcode_pass@1: 0.000000, humaneval_pass@1: 0.115854
+Step 00400/00764 | Training loss: 0.566004| lrm: 0.476440| num_tokens: 12,514
+Step 00401/00764 | Training loss: 0.748738| lrm: 0.475131| num_tokens: 15,088
+Step 00402/00764 | Training loss: 1.040545| lrm: 0.473822| num_tokens: 7,462
+Step 00403/00764 | Training loss: 1.133390| lrm: 0.472513| num_tokens: 10,539
+Step 00404/00764 | Training loss: 0.690387| lrm: 0.471204| num_tokens: 11,716
+Step 00405/00764 | Training loss: 1.039551| lrm: 0.469895| num_tokens: 6,885
+Step 00406/00764 | Training loss: 0.769301| lrm: 0.468586| num_tokens: 10,963
+Step 00407/00764 | Training loss: 0.760836| lrm: 0.467277| num_tokens: 11,317
+Step 00408/00764 | Training loss: 0.926059| lrm: 0.465969| num_tokens: 9,908
+Step 00409/00764 | Training loss: 0.854798| lrm: 0.464660| num_tokens: 11,323
+Step 00410/00764 | Training loss: 0.681351| lrm: 0.463351| num_tokens: 8,713
+Step 00411/00764 | Training loss: 0.567482| lrm: 0.462042| num_tokens: 10,367
+Step 00412/00764 | Training loss: 0.505631| lrm: 0.460733| num_tokens: 10,675
+Step 00413/00764 | Training loss: 0.720153| lrm: 0.459424| num_tokens: 7,624
+Step 00414/00764 | Training loss: 0.841303| lrm: 0.458115| num_tokens: 10,921
+Step 00415/00764 | Training loss: 0.917775| lrm: 0.456806| num_tokens: 13,549
+Step 00416/00764 | Training loss: 0.526758| lrm: 0.455497| num_tokens: 11,855
+Step 00417/00764 | Training loss: 0.994387| lrm: 0.454188| num_tokens: 11,404
+Step 00418/00764 | Training loss: 0.897660| lrm: 0.452880| num_tokens: 9,161
+Step 00419/00764 | Training loss: 0.823628| lrm: 0.451571| num_tokens: 9,101
+Step 00420/00764 | Training loss: 0.636142| lrm: 0.450262| num_tokens: 12,843
+Step 00421/00764 | Training loss: 0.863008| lrm: 0.448953| num_tokens: 10,145
+Step 00422/00764 | Training loss: 0.754857| lrm: 0.447644| num_tokens: 8,394
+Step 00423/00764 | Training loss: 0.956962| lrm: 0.446335| num_tokens: 12,413
+Step 00424/00764 | Training loss: 0.857925| lrm: 0.445026| num_tokens: 10,485
+Step 00425/00764 | Training loss: 0.722613| lrm: 0.443717| num_tokens: 10,808
+Step 00426/00764 | Training loss: 0.960575| lrm: 0.442408| num_tokens: 9,068
+Step 00427/00764 | Training loss: 0.893460| lrm: 0.441099| num_tokens: 11,253
+Step 00428/00764 | Training loss: 1.280613| lrm: 0.439791| num_tokens: 13,782
+Step 00429/00764 | Training loss: 0.853001| lrm: 0.438482| num_tokens: 9,851
+Step 00430/00764 | Training loss: 1.136858| lrm: 0.437173| num_tokens: 12,266
+Step 00431/00764 | Training loss: 0.416715| lrm: 0.435864| num_tokens: 8,998
+Step 00432/00764 | Training loss: 0.651791| lrm: 0.434555| num_tokens: 10,928
+Step 00433/00764 | Training loss: 1.248936| lrm: 0.433246| num_tokens: 14,521
+Step 00434/00764 | Training loss: 0.776950| lrm: 0.431937| num_tokens: 11,624
+Step 00435/00764 | Training loss: 0.723066| lrm: 0.430628| num_tokens: 12,772
+Step 00436/00764 | Training loss: 0.414764| lrm: 0.429319| num_tokens: 10,560
+Step 00437/00764 | Training loss: 1.309311| lrm: 0.428010| num_tokens: 9,084
+Step 00438/00764 | Training loss: 0.740871| lrm: 0.426702| num_tokens: 8,632
+Step 00439/00764 | Training loss: 0.781856| lrm: 0.425393| num_tokens: 12,018
+Step 00440/00764 | Training loss: 1.007192| lrm: 0.424084| num_tokens: 11,700
+Step 00441/00764 | Training loss: 0.757088| lrm: 0.422775| num_tokens: 9,212
+Step 00442/00764 | Training loss: 1.077156| lrm: 0.421466| num_tokens: 8,889
+Step 00443/00764 | Training loss: 0.640069| lrm: 0.420157| num_tokens: 9,655
+Step 00444/00764 | Training loss: 0.827106| lrm: 0.418848| num_tokens: 9,965
+Step 00445/00764 | Training loss: 0.676796| lrm: 0.417539| num_tokens: 14,047
+Step 00446/00764 | Training loss: 1.209887| lrm: 0.416230| num_tokens: 11,855
+Step 00447/00764 | Training loss: 0.647581| lrm: 0.414921| num_tokens: 10,413
+Step 00448/00764 | Training loss: 0.431101| lrm: 0.413613| num_tokens: 9,774
+Step 00449/00764 | Training loss: 0.411776| lrm: 0.412304| num_tokens: 7,304
+Step 00450/00764 | Training loss: 0.699294| lrm: 0.410995| num_tokens: 7,495
+Step 00451/00764 | Training loss: 0.568720| lrm: 0.409686| num_tokens: 12,010
+Step 00452/00764 | Training loss: 0.679953| lrm: 0.408377| num_tokens: 9,824
+Step 00453/00764 | Training loss: 1.071606| lrm: 0.407068| num_tokens: 9,621
+Step 00454/00764 | Training loss: 0.855835| lrm: 0.405759| num_tokens: 10,356
+Step 00455/00764 | Training loss: 1.105314| lrm: 0.404450| num_tokens: 8,319
+Step 00456/00764 | Training loss: 1.016367| lrm: 0.403141| num_tokens: 10,118
+Step 00457/00764 | Training loss: 1.260516| lrm: 0.401832| num_tokens: 14,424
+Step 00458/00764 | Training loss: 0.306467| lrm: 0.400524| num_tokens: 14,612
+Step 00459/00764 | Training loss: 0.782845| lrm: 0.399215| num_tokens: 8,740
+Step 00460/00764 | Training loss: 0.912417| lrm: 0.397906| num_tokens: 9,344
+Step 00461/00764 | Training loss: 0.971220| lrm: 0.396597| num_tokens: 12,579
+Step 00462/00764 | Training loss: 0.795764| lrm: 0.395288| num_tokens: 12,359
+Step 00463/00764 | Training loss: 0.828640| lrm: 0.393979| num_tokens: 12,600
+Step 00464/00764 | Training loss: 0.766051| lrm: 0.392670| num_tokens: 14,034
+Step 00465/00764 | Training loss: 0.837926| lrm: 0.391361| num_tokens: 9,412
+Step 00466/00764 | Training loss: 0.579800| lrm: 0.390052| num_tokens: 16,439
+Step 00467/00764 | Training loss: 1.007930| lrm: 0.388743| num_tokens: 9,375
+Step 00468/00764 | Training loss: 0.866527| lrm: 0.387435| num_tokens: 10,340
+Step 00469/00764 | Training loss: 0.969856| lrm: 0.386126| num_tokens: 12,666
+Step 00470/00764 | Training loss: 0.816239| lrm: 0.384817| num_tokens: 9,194
+Step 00471/00764 | Training loss: 0.628203| lrm: 0.383508| num_tokens: 11,807
+Step 00472/00764 | Training loss: 0.483601| lrm: 0.382199| num_tokens: 8,089
+Step 00473/00764 | Training loss: 0.836640| lrm: 0.380890| num_tokens: 9,749
+Step 00474/00764 | Training loss: 0.936416| lrm: 0.379581| num_tokens: 11,175
+Step 00475/00764 | Training loss: 0.787465| lrm: 0.378272| num_tokens: 12,306
+Step 00476/00764 | Training loss: 0.671068| lrm: 0.376963| num_tokens: 8,266
+Step 00477/00764 | Training loss: 0.442999| lrm: 0.375654| num_tokens: 8,233
+Step 00478/00764 | Training loss: 0.918239| lrm: 0.374346| num_tokens: 6,199
+Step 00479/00764 | Training loss: 0.911553| lrm: 0.373037| num_tokens: 10,940
+Step 00480/00764 | Training loss: 0.921223| lrm: 0.371728| num_tokens: 7,986
+Step 00481/00764 | Training loss: 0.900408| lrm: 0.370419| num_tokens: 10,749
+Step 00482/00764 | Training loss: 0.665145| lrm: 0.369110| num_tokens: 8,946
+Step 00483/00764 | Training loss: 0.699225| lrm: 0.367801| num_tokens: 12,936
+Step 00484/00764 | Training loss: 0.892414| lrm: 0.366492| num_tokens: 8,629
+Step 00485/00764 | Training loss: 0.415235| lrm: 0.365183| num_tokens: 9,252
+Step 00486/00764 | Training loss: 0.951006| lrm: 0.363874| num_tokens: 10,058
+Step 00487/00764 | Training loss: 0.916882| lrm: 0.362565| num_tokens: 13,925
+Step 00488/00764 | Training loss: 1.003580| lrm: 0.361257| num_tokens: 9,294
+Step 00489/00764 | Training loss: 1.221361| lrm: 0.359948| num_tokens: 13,026
+Step 00490/00764 | Training loss: 1.014119| lrm: 0.358639| num_tokens: 8,959
+Step 00491/00764 | Training loss: 1.205692| lrm: 0.357330| num_tokens: 12,286
+Step 00492/00764 | Training loss: 0.641314| lrm: 0.356021| num_tokens: 13,323
+Step 00493/00764 | Training loss: 1.034816| lrm: 0.354712| num_tokens: 13,301
+Step 00494/00764 | Training loss: 0.710355| lrm: 0.353403| num_tokens: 8,439
+Step 00495/00764 | Training loss: 1.052864| lrm: 0.352094| num_tokens: 5,296
+Step 00496/00764 | Training loss: 0.659646| lrm: 0.350785| num_tokens: 12,962
+Step 00497/00764 | Training loss: 0.679745| lrm: 0.349476| num_tokens: 7,142
+Step 00498/00764 | Training loss: 0.867668| lrm: 0.348168| num_tokens: 10,570
+Step 00499/00764 | Training loss: 0.599548| lrm: 0.346859| num_tokens: 11,324
+Step 00500 | Validation loss: 1.011966
+Step 00500/00764 | Training loss: 0.984650| lrm: 0.345550| num_tokens: 9,914
+Step 00501/00764 | Training loss: 0.677871| lrm: 0.344241| num_tokens: 14,300
+Step 00502/00764 | Training loss: 1.401902| lrm: 0.342932| num_tokens: 13,190
+Step 00503/00764 | Training loss: 0.983179| lrm: 0.341623| num_tokens: 9,333
+Step 00504/00764 | Training loss: 0.788138| lrm: 0.340314| num_tokens: 10,178
+Step 00505/00764 | Training loss: 0.561320| lrm: 0.339005| num_tokens: 11,162
+Step 00506/00764 | Training loss: 0.929209| lrm: 0.337696| num_tokens: 10,081
+Step 00507/00764 | Training loss: 0.608624| lrm: 0.336387| num_tokens: 13,900
+Step 00508/00764 | Training loss: 0.634364| lrm: 0.335079| num_tokens: 9,665
+Step 00509/00764 | Training loss: 0.599581| lrm: 0.333770| num_tokens: 12,355
+Step 00510/00764 | Training loss: 0.697425| lrm: 0.332461| num_tokens: 12,482
+Step 00511/00764 | Training loss: 0.439482| lrm: 0.331152| num_tokens: 13,777
+Step 00512/00764 | Training loss: 1.078836| lrm: 0.329843| num_tokens: 15,198
+Step 00513/00764 | Training loss: 1.095726| lrm: 0.328534| num_tokens: 10,857
+Step 00514/00764 | Training loss: 0.572006| lrm: 0.327225| num_tokens: 7,945
+Step 00515/00764 | Training loss: 1.069743| lrm: 0.325916| num_tokens: 12,174
+Step 00516/00764 | Training loss: 1.052746| lrm: 0.324607| num_tokens: 12,867
+Step 00517/00764 | Training loss: 0.495005| lrm: 0.323298| num_tokens: 13,500
+Step 00518/00764 | Training loss: 1.049645| lrm: 0.321990| num_tokens: 8,278
+Step 00519/00764 | Training loss: 1.055062| lrm: 0.320681| num_tokens: 8,232
+Step 00520/00764 | Training loss: 1.201819| lrm: 0.319372| num_tokens: 12,425
+Step 00521/00764 | Training loss: 1.166825| lrm: 0.318063| num_tokens: 12,032
+Step 00522/00764 | Training loss: 0.972563| lrm: 0.316754| num_tokens: 13,480
+Step 00523/00764 | Training loss: 0.950172| lrm: 0.315445| num_tokens: 13,381
+Step 00524/00764 | Training loss: 0.701005| lrm: 0.314136| num_tokens: 12,441
+Step 00525/00764 | Training loss: 0.890984| lrm: 0.312827| num_tokens: 10,220
+Step 00526/00764 | Training loss: 1.144813| lrm: 0.311518| num_tokens: 11,799
+Step 00527/00764 | Training loss: 0.924991| lrm: 0.310209| num_tokens: 5,824
+Step 00528/00764 | Training loss: 1.017116| lrm: 0.308901| num_tokens: 10,144
+Step 00529/00764 | Training loss: 0.931140| lrm: 0.307592| num_tokens: 14,232
+Step 00530/00764 | Training loss: 0.878631| lrm: 0.306283| num_tokens: 9,909
+Step 00531/00764 | Training loss: 0.621572| lrm: 0.304974| num_tokens: 9,858
+Step 00532/00764 | Training loss: 0.872999| lrm: 0.303665| num_tokens: 16,647
+Step 00533/00764 | Training loss: 0.802764| lrm: 0.302356| num_tokens: 9,230
+Step 00534/00764 | Training loss: 0.503808| lrm: 0.301047| num_tokens: 9,667
+Step 00535/00764 | Training loss: 0.613034| lrm: 0.299738| num_tokens: 12,447
+Step 00536/00764 | Training loss: 0.680234| lrm: 0.298429| num_tokens: 9,186
+Step 00537/00764 | Training loss: 0.739444| lrm: 0.297120| num_tokens: 12,687
+Step 00538/00764 | Training loss: 0.909062| lrm: 0.295812| num_tokens: 8,438
+Step 00539/00764 | Training loss: 0.664191| lrm: 0.294503| num_tokens: 8,164
+Step 00540/00764 | Training loss: 0.987040| lrm: 0.293194| num_tokens: 11,536
+Step 00541/00764 | Training loss: 1.110643| lrm: 0.291885| num_tokens: 8,413
+Step 00542/00764 | Training loss: 1.001889| lrm: 0.290576| num_tokens: 7,156
+Step 00543/00764 | Training loss: 1.079233| lrm: 0.289267| num_tokens: 9,112
+Step 00544/00764 | Training loss: 1.212096| lrm: 0.287958| num_tokens: 8,855
+Step 00545/00764 | Training loss: 0.726789| lrm: 0.286649| num_tokens: 9,860
+Step 00546/00764 | Training loss: 1.085629| lrm: 0.285340| num_tokens: 8,908
+Step 00547/00764 | Training loss: 1.011400| lrm: 0.284031| num_tokens: 9,176
+Step 00548/00764 | Training loss: 0.948811| lrm: 0.282723| num_tokens: 10,651
+Step 00549/00764 | Training loss: 0.898895| lrm: 0.281414| num_tokens: 11,123
+Step 00550/00764 | Training loss: 0.879568| lrm: 0.280105| num_tokens: 14,807
+Step 00551/00764 | Training loss: 0.969084| lrm: 0.278796| num_tokens: 8,672
+Step 00552/00764 | Training loss: 0.868527| lrm: 0.277487| num_tokens: 8,982
+Step 00553/00764 | Training loss: 1.110333| lrm: 0.276178| num_tokens: 9,997
+Step 00554/00764 | Training loss: 0.953294| lrm: 0.274869| num_tokens: 13,191
+Step 00555/00764 | Training loss: 0.854622| lrm: 0.273560| num_tokens: 8,895
+Step 00556/00764 | Training loss: 1.458336| lrm: 0.272251| num_tokens: 12,398
+Step 00557/00764 | Training loss: 0.862737| lrm: 0.270942| num_tokens: 10,372
+Step 00558/00764 | Training loss: 0.433862| lrm: 0.269634| num_tokens: 7,751
+Step 00559/00764 | Training loss: 0.577202| lrm: 0.268325| num_tokens: 7,086
+Step 00560/00764 | Training loss: 0.887838| lrm: 0.267016| num_tokens: 17,250
+Step 00561/00764 | Training loss: 0.701516| lrm: 0.265707| num_tokens: 11,501
+Step 00562/00764 | Training loss: 0.613603| lrm: 0.264398| num_tokens: 9,768
+Step 00563/00764 | Training loss: 0.722102| lrm: 0.263089| num_tokens: 11,914
+Step 00564/00764 | Training loss: 0.678707| lrm: 0.261780| num_tokens: 8,615
+Step 00565/00764 | Training loss: 0.525483| lrm: 0.260471| num_tokens: 9,168
+Step 00566/00764 | Training loss: 1.172616| lrm: 0.259162| num_tokens: 10,878
+Step 00567/00764 | Training loss: 1.011724| lrm: 0.257853| num_tokens: 14,625
+Step 00568/00764 | Training loss: 0.931794| lrm: 0.256545| num_tokens: 8,986
+Step 00569/00764 | Training loss: 0.657271| lrm: 0.255236| num_tokens: 10,821
+Step 00570/00764 | Training loss: 1.174074| lrm: 0.253927| num_tokens: 12,320
+Step 00571/00764 | Training loss: 0.839937| lrm: 0.252618| num_tokens: 8,263
+Step 00572/00764 | Training loss: 0.729138| lrm: 0.251309| num_tokens: 10,239
+Step 00573/00764 | Training loss: 0.297987| lrm: 0.250000| num_tokens: 9,019
+Step 00574/00764 | Training loss: 0.850727| lrm: 0.248691| num_tokens: 6,835
+Step 00575/00764 | Training loss: 0.837359| lrm: 0.247382| num_tokens: 12,796
+Step 00576/00764 | Training loss: 1.293731| lrm: 0.246073| num_tokens: 15,562
+Step 00577/00764 | Training loss: 0.904527| lrm: 0.244764| num_tokens: 8,711
+Step 00578/00764 | Training loss: 0.630558| lrm: 0.243455| num_tokens: 12,204
+Step 00579/00764 | Training loss: 0.447668| lrm: 0.242147| num_tokens: 8,797
+Step 00580/00764 | Training loss: 0.773191| lrm: 0.240838| num_tokens: 9,995
+Step 00581/00764 | Training loss: 0.969725| lrm: 0.239529| num_tokens: 15,399
+Step 00582/00764 | Training loss: 1.079771| lrm: 0.238220| num_tokens: 8,693
+Step 00583/00764 | Training loss: 0.912696| lrm: 0.236911| num_tokens: 9,733
+Step 00584/00764 | Training loss: 0.411091| lrm: 0.235602| num_tokens: 9,379
+Step 00585/00764 | Training loss: 1.210985| lrm: 0.234293| num_tokens: 10,486
+Step 00586/00764 | Training loss: 0.718445| lrm: 0.232984| num_tokens: 9,730
+Step 00587/00764 | Training loss: 0.679793| lrm: 0.231675| num_tokens: 15,004
+Step 00588/00764 | Training loss: 1.085907| lrm: 0.230366| num_tokens: 10,996
+Step 00589/00764 | Training loss: 0.745441| lrm: 0.229058| num_tokens: 13,970
+Step 00590/00764 | Training loss: 0.997783| lrm: 0.227749| num_tokens: 12,715
+Step 00591/00764 | Training loss: 0.925403| lrm: 0.226440| num_tokens: 12,806
+Step 00592/00764 | Training loss: 0.896359| lrm: 0.225131| num_tokens: 11,827
+Step 00593/00764 | Training loss: 0.698546| lrm: 0.223822| num_tokens: 8,983
+Step 00594/00764 | Training loss: 0.829523| lrm: 0.222513| num_tokens: 12,165
+Step 00595/00764 | Training loss: 0.725201| lrm: 0.221204| num_tokens: 16,804
+Step 00596/00764 | Training loss: 0.526768| lrm: 0.219895| num_tokens: 7,571
+Step 00597/00764 | Training loss: 0.648045| lrm: 0.218586| num_tokens: 15,987
+Step 00598/00764 | Training loss: 0.987306| lrm: 0.217277| num_tokens: 9,761
+Step 00599/00764 | Training loss: 0.647823| lrm: 0.215969| num_tokens: 12,507
+Step 00600 | Validation loss: 1.011664
+2025-11-30 09:37:15,745 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:37:15,756 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/cais/mmlu/c30699e8356da336a370243923dbaf21066bb9fe/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:37:15,813 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:15,946 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/cais/mmlu/cais/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:16,138 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:16,270 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=cais/mmlu "HTTP/1.1 200 OK"
+Final: 59/200 (29.50%)
+2025-11-30 09:37:16,427 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:37:16,438 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/allenai/ai2_arc/210d026faf9955653af8916fad021475a3f00453/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:37:16,490 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:16,535 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/allenai/ai2_arc/allenai/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:16,590 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:16,653 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=allenai/ai2_arc "HTTP/1.1 200 OK"
+2025-11-30 09:37:16,706 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/dataset_infos.json "HTTP/1.1 404 Not Found"
+Final: 80/200 (40.00%)
+2025-11-30 09:37:16,888 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:37:16,898 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/newfacade/LeetCodeDataset/215604aeed660029df7de2fea5a4d7b6ed476a08/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:37:17,007 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:17,049 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/newfacade/LeetCodeDataset/newfacade/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:17,105 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:17,173 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=newfacade/LeetCodeDataset "HTTP/1.1 200 OK"
+2025-11-30 09:37:17,229 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08/data?recursive=true&expand=false "HTTP/1.1 404 Not Found"
+2025-11-30 09:37:17,291 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 0/15 (0.00%)
+==================================================
+Final: 0/119 (0.00%)
+2025-11-30 09:38:15,628 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:38:15,639 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/openai/openai_humaneval/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:38:15,691 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:38:15,832 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/openai/openai_humaneval/openai/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:38:15,886 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:38:15,966 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=openai/openai_humaneval "HTTP/1.1 200 OK"
+2025-11-30 09:38:16,067 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 3/21 (14.29%)
+==================================================
+Final: 18/164 (10.98%)
+Step 00600 | mmlu_acc: 0.295000, arc_easy_acc: 0.400000, leetcode_pass@1: 0.000000, humaneval_pass@1: 0.109756
+Step 00600/00764 | Training loss: 1.096807| lrm: 0.214660| num_tokens: 9,874
+Step 00601/00764 | Training loss: 0.631927| lrm: 0.213351| num_tokens: 7,149
+Step 00602/00764 | Training loss: 0.802766| lrm: 0.212042| num_tokens: 13,228
+Step 00603/00764 | Training loss: 0.945810| lrm: 0.210733| num_tokens: 12,765
+Step 00604/00764 | Training loss: 0.807084| lrm: 0.209424| num_tokens: 13,154
+Step 00605/00764 | Training loss: 0.932052| lrm: 0.208115| num_tokens: 12,845
+Step 00606/00764 | Training loss: 0.665588| lrm: 0.206806| num_tokens: 8,345
+Step 00607/00764 | Training loss: 0.400526| lrm: 0.205497| num_tokens: 11,681
+Step 00608/00764 | Training loss: 1.230002| lrm: 0.204188| num_tokens: 11,785
+Step 00609/00764 | Training loss: 0.729761| lrm: 0.202880| num_tokens: 9,306
+Step 00610/00764 | Training loss: 0.677081| lrm: 0.201571| num_tokens: 11,266
+Step 00611/00764 | Training loss: 0.652032| lrm: 0.200262| num_tokens: 10,579
+Step 00612/00764 | Training loss: 0.737949| lrm: 0.198953| num_tokens: 11,953
+Step 00613/00764 | Training loss: 1.289866| lrm: 0.197644| num_tokens: 10,436
+Step 00614/00764 | Training loss: 0.955334| lrm: 0.196335| num_tokens: 10,431
+Step 00615/00764 | Training loss: 0.975735| lrm: 0.195026| num_tokens: 12,343
+Step 00616/00764 | Training loss: 1.180553| lrm: 0.193717| num_tokens: 12,442
+Step 00617/00764 | Training loss: 0.974841| lrm: 0.192408| num_tokens: 12,321
+Step 00618/00764 | Training loss: 0.782526| lrm: 0.191099| num_tokens: 16,187
+Step 00619/00764 | Training loss: 1.016292| lrm: 0.189791| num_tokens: 13,029
+Step 00620/00764 | Training loss: 0.954367| lrm: 0.188482| num_tokens: 6,906
+Step 00621/00764 | Training loss: 0.842162| lrm: 0.187173| num_tokens: 12,949
+Step 00622/00764 | Training loss: 0.610694| lrm: 0.185864| num_tokens: 11,123
+Step 00623/00764 | Training loss: 0.704647| lrm: 0.184555| num_tokens: 9,912
+Step 00624/00764 | Training loss: 1.336635| lrm: 0.183246| num_tokens: 9,054
+Step 00625/00764 | Training loss: 0.816632| lrm: 0.181937| num_tokens: 10,593
+Step 00626/00764 | Training loss: 0.451978| lrm: 0.180628| num_tokens: 13,325
+Step 00627/00764 | Training loss: 0.937114| lrm: 0.179319| num_tokens: 8,064
+Step 00628/00764 | Training loss: 0.626003| lrm: 0.178010| num_tokens: 10,763
+Step 00629/00764 | Training loss: 0.788993| lrm: 0.176702| num_tokens: 10,795
+Step 00630/00764 | Training loss: 0.635137| lrm: 0.175393| num_tokens: 8,205
+Step 00631/00764 | Training loss: 1.043299| lrm: 0.174084| num_tokens: 14,323
+Step 00632/00764 | Training loss: 1.240948| lrm: 0.172775| num_tokens: 10,046
+Step 00633/00764 | Training loss: 0.556797| lrm: 0.171466| num_tokens: 14,809
+Step 00634/00764 | Training loss: 0.994147| lrm: 0.170157| num_tokens: 9,320
+Step 00635/00764 | Training loss: 1.110384| lrm: 0.168848| num_tokens: 13,327
+Step 00636/00764 | Training loss: 0.866912| lrm: 0.167539| num_tokens: 12,857
+Step 00637/00764 | Training loss: 0.785248| lrm: 0.166230| num_tokens: 13,478
+Step 00638/00764 | Training loss: 0.422013| lrm: 0.164921| num_tokens: 10,358
+Step 00639/00764 | Training loss: 1.171690| lrm: 0.163613| num_tokens: 11,250
+Step 00640/00764 | Training loss: 0.789869| lrm: 0.162304| num_tokens: 8,513
+Step 00641/00764 | Training loss: 0.684908| lrm: 0.160995| num_tokens: 9,114
+Step 00642/00764 | Training loss: 0.766784| lrm: 0.159686| num_tokens: 8,834
+Step 00643/00764 | Training loss: 1.162544| lrm: 0.158377| num_tokens: 9,433
+Step 00644/00764 | Training loss: 0.805211| lrm: 0.157068| num_tokens: 6,325
+Step 00645/00764 | Training loss: 0.637831| lrm: 0.155759| num_tokens: 10,424
+Step 00646/00764 | Training loss: 0.750453| lrm: 0.154450| num_tokens: 9,187
+Step 00647/00764 | Training loss: 0.926036| lrm: 0.153141| num_tokens: 10,033
+Step 00648/00764 | Training loss: 1.285844| lrm: 0.151832| num_tokens: 13,932
+Step 00649/00764 | Training loss: 0.702824| lrm: 0.150524| num_tokens: 4,786
+Step 00650/00764 | Training loss: 1.098405| lrm: 0.149215| num_tokens: 8,161
+Step 00651/00764 | Training loss: 1.332688| lrm: 0.147906| num_tokens: 11,358
+Step 00652/00764 | Training loss: 0.679215| lrm: 0.146597| num_tokens: 8,788
+Step 00653/00764 | Training loss: 0.650875| lrm: 0.145288| num_tokens: 8,823
+Step 00654/00764 | Training loss: 0.732383| lrm: 0.143979| num_tokens: 9,965
+Step 00655/00764 | Training loss: 0.698775| lrm: 0.142670| num_tokens: 12,092
+Step 00656/00764 | Training loss: 0.602725| lrm: 0.141361| num_tokens: 9,899
+Step 00657/00764 | Training loss: 1.090655| lrm: 0.140052| num_tokens: 8,533
+Step 00658/00764 | Training loss: 0.692534| lrm: 0.138743| num_tokens: 8,529
+Step 00659/00764 | Training loss: 0.758548| lrm: 0.137435| num_tokens: 10,739
+Step 00660/00764 | Training loss: 0.888892| lrm: 0.136126| num_tokens: 10,719
+Step 00661/00764 | Training loss: 1.012602| lrm: 0.134817| num_tokens: 11,152
+Step 00662/00764 | Training loss: 0.634699| lrm: 0.133508| num_tokens: 13,960
+Step 00663/00764 | Training loss: 0.675186| lrm: 0.132199| num_tokens: 11,750
+Step 00664/00764 | Training loss: 0.882206| lrm: 0.130890| num_tokens: 9,015
+Step 00665/00764 | Training loss: 0.713936| lrm: 0.129581| num_tokens: 14,464
+Step 00666/00764 | Training loss: 0.881954| lrm: 0.128272| num_tokens: 8,577
+Step 00667/00764 | Training loss: 0.614758| lrm: 0.126963| num_tokens: 10,476
+Step 00668/00764 | Training loss: 0.844649| lrm: 0.125654| num_tokens: 16,951
+Step 00669/00764 | Training loss: 0.736047| lrm: 0.124346| num_tokens: 13,486
+Step 00670/00764 | Training loss: 0.859695| lrm: 0.123037| num_tokens: 13,340
+Step 00671/00764 | Training loss: 0.625112| lrm: 0.121728| num_tokens: 8,283
+Step 00672/00764 | Training loss: 0.521114| lrm: 0.120419| num_tokens: 9,947
+Step 00673/00764 | Training loss: 0.650125| lrm: 0.119110| num_tokens: 10,015
+Step 00674/00764 | Training loss: 0.633263| lrm: 0.117801| num_tokens: 12,739
+Step 00675/00764 | Training loss: 0.975030| lrm: 0.116492| num_tokens: 9,178
+Step 00676/00764 | Training loss: 0.769552| lrm: 0.115183| num_tokens: 10,854
+Step 00677/00764 | Training loss: 0.746888| lrm: 0.113874| num_tokens: 9,288
+Step 00678/00764 | Training loss: 1.131655| lrm: 0.112565| num_tokens: 7,767
+Step 00679/00764 | Training loss: 0.944423| lrm: 0.111257| num_tokens: 12,916
+Step 00680/00764 | Training loss: 1.267610| lrm: 0.109948| num_tokens: 11,850
+Step 00681/00764 | Training loss: 0.733644| lrm: 0.108639| num_tokens: 9,397
+Step 00682/00764 | Training loss: 0.914291| lrm: 0.107330| num_tokens: 10,882
+Step 00683/00764 | Training loss: 0.651685| lrm: 0.106021| num_tokens: 10,455
+Step 00684/00764 | Training loss: 0.807735| lrm: 0.104712| num_tokens: 7,763
+Step 00685/00764 | Training loss: 0.380443| lrm: 0.103403| num_tokens: 11,507
+Step 00686/00764 | Training loss: 0.971216| lrm: 0.102094| num_tokens: 11,605
+Step 00687/00764 | Training loss: 0.627250| lrm: 0.100785| num_tokens: 10,719
+Step 00688/00764 | Training loss: 0.527859| lrm: 0.099476| num_tokens: 14,243
+Step 00689/00764 | Training loss: 1.380449| lrm: 0.098168| num_tokens: 10,786
+Step 00690/00764 | Training loss: 0.755211| lrm: 0.096859| num_tokens: 9,312
+Step 00691/00764 | Training loss: 0.534109| lrm: 0.095550| num_tokens: 8,792
+Step 00692/00764 | Training loss: 0.616089| lrm: 0.094241| num_tokens: 13,434
+Step 00693/00764 | Training loss: 0.757807| lrm: 0.092932| num_tokens: 8,379
+Step 00694/00764 | Training loss: 0.878612| lrm: 0.091623| num_tokens: 14,565
+Step 00695/00764 | Training loss: 0.712783| lrm: 0.090314| num_tokens: 7,093
+Step 00696/00764 | Training loss: 0.762663| lrm: 0.089005| num_tokens: 15,078
+Step 00697/00764 | Training loss: 1.199709| lrm: 0.087696| num_tokens: 11,634
+Step 00698/00764 | Training loss: 1.015760| lrm: 0.086387| num_tokens: 10,585
+Step 00699/00764 | Training loss: 0.670104| lrm: 0.085079| num_tokens: 9,301
+Step 00700 | Validation loss: 1.011651
+Step 00700/00764 | Training loss: 0.699132| lrm: 0.083770| num_tokens: 13,911
+Step 00701/00764 | Training loss: 1.081606| lrm: 0.082461| num_tokens: 10,273
+Step 00702/00764 | Training loss: 1.327805| lrm: 0.081152| num_tokens: 9,793
+Step 00703/00764 | Training loss: 2.085316| lrm: 0.079843| num_tokens: 14,603
+Step 00704/00764 | Training loss: 1.008132| lrm: 0.078534| num_tokens: 12,083
+Step 00705/00764 | Training loss: 0.596894| lrm: 0.077225| num_tokens: 8,896
+Step 00706/00764 | Training loss: 0.865763| lrm: 0.075916| num_tokens: 11,381
+Step 00707/00764 | Training loss: 1.496864| lrm: 0.074607| num_tokens: 11,081
+Step 00708/00764 | Training loss: 0.798383| lrm: 0.073298| num_tokens: 8,720
+Step 00709/00764 | Training loss: 0.628516| lrm: 0.071990| num_tokens: 12,295
+Step 00710/00764 | Training loss: 0.674418| lrm: 0.070681| num_tokens: 14,706
+Step 00711/00764 | Training loss: 0.550916| lrm: 0.069372| num_tokens: 5,959
+Step 00712/00764 | Training loss: 0.701157| lrm: 0.068063| num_tokens: 10,465
+Step 00713/00764 | Training loss: 0.632060| lrm: 0.066754| num_tokens: 10,337
+Step 00714/00764 | Training loss: 0.717339| lrm: 0.065445| num_tokens: 10,503
+Step 00715/00764 | Training loss: 0.875844| lrm: 0.064136| num_tokens: 11,784
+Step 00716/00764 | Training loss: 0.795375| lrm: 0.062827| num_tokens: 9,904
+Step 00717/00764 | Training loss: 1.139243| lrm: 0.061518| num_tokens: 11,101
+Step 00718/00764 | Training loss: 1.004447| lrm: 0.060209| num_tokens: 9,538
+Step 00719/00764 | Training loss: 0.722271| lrm: 0.058901| num_tokens: 10,634
+Step 00720/00764 | Training loss: 0.891603| lrm: 0.057592| num_tokens: 9,579
+Step 00721/00764 | Training loss: 0.537763| lrm: 0.056283| num_tokens: 8,662
+Step 00722/00764 | Training loss: 0.377132| lrm: 0.054974| num_tokens: 8,033
+Step 00723/00764 | Training loss: 0.612330| lrm: 0.053665| num_tokens: 10,231
+Step 00724/00764 | Training loss: 0.438072| lrm: 0.052356| num_tokens: 9,544
+Step 00725/00764 | Training loss: 0.822162| lrm: 0.051047| num_tokens: 7,719
+Step 00726/00764 | Training loss: 0.654481| lrm: 0.049738| num_tokens: 12,419
+Step 00727/00764 | Training loss: 0.777730| lrm: 0.048429| num_tokens: 14,749
+Step 00728/00764 | Training loss: 0.704383| lrm: 0.047120| num_tokens: 10,813
+Step 00729/00764 | Training loss: 0.391804| lrm: 0.045812| num_tokens: 12,340
+Step 00730/00764 | Training loss: 1.056134| lrm: 0.044503| num_tokens: 10,684
+Step 00731/00764 | Training loss: 0.788116| lrm: 0.043194| num_tokens: 11,364
+Step 00732/00764 | Training loss: 0.730918| lrm: 0.041885| num_tokens: 10,696
+Step 00733/00764 | Training loss: 0.607188| lrm: 0.040576| num_tokens: 10,040
+Step 00734/00764 | Training loss: 1.344399| lrm: 0.039267| num_tokens: 10,136
+Step 00735/00764 | Training loss: 0.699130| lrm: 0.037958| num_tokens: 10,976
+Step 00736/00764 | Training loss: 0.903960| lrm: 0.036649| num_tokens: 9,561
+Step 00737/00764 | Training loss: 0.859398| lrm: 0.035340| num_tokens: 9,890
+Step 00738/00764 | Training loss: 0.929202| lrm: 0.034031| num_tokens: 15,264
+Step 00739/00764 | Training loss: 1.048922| lrm: 0.032723| num_tokens: 13,231
+Step 00740/00764 | Training loss: 0.904930| lrm: 0.031414| num_tokens: 10,490
+Step 00741/00764 | Training loss: 0.727057| lrm: 0.030105| num_tokens: 8,366
+Step 00742/00764 | Training loss: 0.949916| lrm: 0.028796| num_tokens: 16,231
+Step 00743/00764 | Training loss: 0.803842| lrm: 0.027487| num_tokens: 9,450
+Step 00744/00764 | Training loss: 1.020735| lrm: 0.026178| num_tokens: 13,096
+Step 00745/00764 | Training loss: 0.837162| lrm: 0.024869| num_tokens: 8,116
+Step 00746/00764 | Training loss: 1.228861| lrm: 0.023560| num_tokens: 13,847
+Step 00747/00764 | Training loss: 0.948821| lrm: 0.022251| num_tokens: 9,237
+Step 00748/00764 | Training loss: 0.920419| lrm: 0.020942| num_tokens: 11,385
+Step 00749/00764 | Training loss: 1.042986| lrm: 0.019634| num_tokens: 12,323
+Step 00750/00764 | Training loss: 0.643816| lrm: 0.018325| num_tokens: 9,226
+Step 00751/00764 | Training loss: 0.650323| lrm: 0.017016| num_tokens: 10,994
+Step 00752/00764 | Training loss: 0.809843| lrm: 0.015707| num_tokens: 10,464
+Step 00753/00764 | Training loss: 0.666880| lrm: 0.014398| num_tokens: 8,566
+Step 00754/00764 | Training loss: 0.811885| lrm: 0.013089| num_tokens: 11,447
+Step 00755/00764 | Training loss: 0.855978| lrm: 0.011780| num_tokens: 12,871
+Step 00756/00764 | Training loss: 1.034663| lrm: 0.010471| num_tokens: 10,318
+Step 00757/00764 | Training loss: 0.654549| lrm: 0.009162| num_tokens: 11,117
+Step 00758/00764 | Training loss: 0.623258| lrm: 0.007853| num_tokens: 8,334
+Step 00759/00764 | Training loss: 0.984903| lrm: 0.006545| num_tokens: 11,291
+Step 00760/00764 | Training loss: 0.922190| lrm: 0.005236| num_tokens: 13,518
+Step 00761/00764 | Training loss: 0.764369| lrm: 0.003927| num_tokens: 7,240
+Step 00762/00764 | Training loss: 0.897903| lrm: 0.002618| num_tokens: 10,699
+Step 00763 | Validation loss: 1.011658
+2025-11-30 09:39:34,241 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:39:34,252 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/cais/mmlu/c30699e8356da336a370243923dbaf21066bb9fe/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:39:34,302 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:34,434 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/cais/mmlu/cais/mmlu.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:34,626 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:34,783 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=cais/mmlu "HTTP/1.1 200 OK"
+Final: 60/200 (30.00%)
+2025-11-30 09:39:34,962 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:39:34,972 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/allenai/ai2_arc/210d026faf9955653af8916fad021475a3f00453/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:39:35,022 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:35,067 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/allenai/ai2_arc/allenai/ai2_arc.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:35,122 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:35,192 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=allenai/ai2_arc "HTTP/1.1 200 OK"
+2025-11-30 09:39:35,242 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/dataset_infos.json "HTTP/1.1 404 Not Found"
+Final: 86/200 (43.00%)
+2025-11-30 09:39:41,290 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:39:41,301 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/newfacade/LeetCodeDataset/215604aeed660029df7de2fea5a4d7b6ed476a08/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:39:41,411 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:41,541 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/newfacade/LeetCodeDataset/newfacade/LeetCodeDataset.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:41,592 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:41,677 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=newfacade/LeetCodeDataset "HTTP/1.1 200 OK"
+2025-11-30 09:39:41,731 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://huggingface.co/api/datasets/newfacade/LeetCodeDataset/tree/215604aeed660029df7de2fea5a4d7b6ed476a08/data?recursive=true&expand=false "HTTP/1.1 404 Not Found"
+2025-11-30 09:39:41,795 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/newfacade/LeetCodeDataset/resolve/215604aeed660029df7de2fea5a4d7b6ed476a08/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 0/15 (0.00%)
+==================================================
+Final: 0/119 (0.00%)
+2025-11-30 09:40:42,398 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-30 09:40:42,409 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/openai/openai_humaneval/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/README.md "HTTP/1.1 200 OK"
+2025-11-30 09:40:42,459 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:40:42,593 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/openai/openai_humaneval/openai/openai_humaneval.py "HTTP/1.1 404 Not Found"
+2025-11-30 09:40:42,647 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-30 09:40:43,077 - httpx - [32m[1mINFO[0m - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=openai/openai_humaneval "HTTP/1.1 200 OK"
+2025-11-30 09:40:43,174 - httpx - [32m[1mINFO[0m - HTTP Request: HEAD https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/dataset_infos.json "HTTP/1.1 404 Not Found"
+[KRank 0 | 3/21 (14.29%)
+==================================================
+Final: 21/164 (12.80%)
+Step 00763 | mmlu_acc: 0.300000, arc_easy_acc: 0.430000, leetcode_pass@1: 0.000000, humaneval_pass@1: 0.128049
+2025-11-30 09:41:43,487 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/ubuntu/.cache/nanochat/chatsft_checkpoints/d20/model_000763.pt
+2025-11-30 09:41:43,489 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/ubuntu/.cache/nanochat/chatsft_checkpoints/d20/meta_000763.json
+✅ Saved model checkpoint to /home/ubuntu/.cache/nanochat/chatsft_checkpoints/d20

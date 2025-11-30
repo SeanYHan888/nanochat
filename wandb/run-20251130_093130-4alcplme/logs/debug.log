@@ -1,0 +1,26 @@
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_setup.py:_flush():81] Current SDK version is 0.21.3
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_setup.py:_flush():81] Configure stats pid to 955304
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_setup.py:_flush():81] Loading settings from /home/ubuntu/.config/wandb/settings
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_setup.py:_flush():81] Loading settings from /home/ubuntu/nanochat/wandb/settings
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_init.py:setup_run_log_directory():686] Logging user logs to /home/ubuntu/nanochat/wandb/run-20251130_093130-4alcplme/logs/debug.log
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_init.py:setup_run_log_directory():687] Logging internal logs to /home/ubuntu/nanochat/wandb/run-20251130_093130-4alcplme/logs/debug-internal.log
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_init.py:init():813] calling init triggers
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_init.py:init():818] wandb.init called with sweep_config: {}
+config: {'run': 'codingsft', 'source': 'mid', 'device_type': '', 'dtype': 'bfloat16', 'device_batch_size': 4, 'num_epochs': 1, 'num_iterations': -1, 'target_examples_per_step': 32, 'unembedding_lr': 0.004, 'embedding_lr': 0.2, 'matrix_lr': 0.02, 'weight_decay': 0.0, 'init_lr_frac': 0.02, 'eval_every': 100, 'eval_steps': 100, 'eval_metrics_every': 200, 'eval_metrics_max_problems': 200, 'leetcode_local_path': '', 'leetcode_easy_stop': 1000, 'leetcode_medium_stop': 2000, 'leetcode_max_eval': 200, 'leetcode_system_prompt': 'You are an expert coding assistant. Return a single ```python``` block with your solution and minimal explanation.', '_wandb': {}}
+2025-11-30 09:31:30,600 INFO    MainThread:955304 [wandb_init.py:init():854] starting backend
+2025-11-30 09:31:30,808 INFO    MainThread:955304 [wandb_init.py:init():857] sending inform_init request
+2025-11-30 09:31:30,822 INFO    MainThread:955304 [wandb_init.py:init():865] backend started and connected
+2025-11-30 09:31:30,824 INFO    MainThread:955304 [wandb_init.py:init():936] updated telemetry
+2025-11-30 09:31:30,828 INFO    MainThread:955304 [wandb_init.py:init():960] communicating run to backend with 90.0 second timeout
+2025-11-30 09:31:31,380 INFO    MainThread:955304 [wandb_init.py:init():1011] starting run threads in backend
+2025-11-30 09:31:31,509 INFO    MainThread:955304 [wandb_run.py:_console_start():2494] atexit reg
+2025-11-30 09:31:31,509 INFO    MainThread:955304 [wandb_run.py:_redirect():2342] redirect: wrap_raw
+2025-11-30 09:31:31,509 INFO    MainThread:955304 [wandb_run.py:_redirect():2411] Wrapping output streams.
+2025-11-30 09:31:31,509 INFO    MainThread:955304 [wandb_run.py:_redirect():2434] Redirects installed.
+2025-11-30 09:31:31,511 INFO    MainThread:955304 [wandb_init.py:init():1057] run started, returning control to user process
+2025-11-30 09:41:43,505 INFO    MainThread:955304 [wandb_run.py:_finish():2260] finishing run can-not-fand-northeastern-university/nanochat-sft/4alcplme
+2025-11-30 09:41:43,505 INFO    MainThread:955304 [wandb_run.py:_atexit_cleanup():2459] got exitcode: 0
+2025-11-30 09:41:43,505 INFO    MainThread:955304 [wandb_run.py:_restore():2441] restore
+2025-11-30 09:41:43,505 INFO    MainThread:955304 [wandb_run.py:_restore():2447] restore done
+2025-11-30 09:41:43,990 INFO    MainThread:955304 [wandb_run.py:_footer_sync_info():3855] logging synced files

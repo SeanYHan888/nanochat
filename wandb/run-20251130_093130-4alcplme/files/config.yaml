@@ -1,0 +1,138 @@
+_wandb:
+    value:
+        cli_version: 0.21.3
+        e:
+            n7yahsvwgkzcdouvhktzm7f7y5rx1adr:
+                args:
+                    - --run=codingsft
+                    - --leetcode_easy_stop=1000
+                    - --leetcode_medium_stop=2000
+                    - --leetcode_max_eval=200
+                    - --eval_metrics_max_problems=200
+                cpu_count: 104
+                cpu_count_logical: 208
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "23443440275456"
+                        used: "69762093056"
+                email: can.not.fand@gmail.com
+                executable: /home/ubuntu/nanochat/.venv/bin/python3
+                git:
+                    commit: abad9ffd61f15eca29cd1a2f86d7781e65911023
+                    remote: https://github.com/SeanYHan888/nanochat.git
+                gpu: NVIDIA H100 80GB HBM3
+                gpu_count: 8
+                gpu_nvidia:
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-336bdaa6-2afe-eb8f-e0c2-78f42c45e948
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-5d246764-feb2-8334-a236-8d5b90861e55
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-72ea9100-aa25-408e-38f7-64e7d2cd08f3
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-e7701065-30ba-27de-9797-8fce8da31d1f
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-00d8bdd8-ed9f-af3c-211a-d410d032c34c
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-5c6efbca-c58d-00e4-e0cc-294c7fda3924
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-edef5ae8-c20d-0917-e2c4-bb7973237192
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H100 80GB HBM3
+                      uuid: GPU-834ff4b6-ed32-2599-3cfe-fa50853162e5
+                host: 192-222-54-190
+                memory:
+                    total: "1902330626048"
+                os: Linux-6.8.0-60-generic-x86_64-with-glibc2.35
+                program: -m scripts.chat_sft
+                python: CPython 3.10.12
+                root: /home/ubuntu/nanochat
+                startedAt: "2025-11-30T09:31:30.599419Z"
+                writerId: n7yahsvwgkzcdouvhktzm7f7y5rx1adr
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+                - 49
+                - 51
+            "2":
+                - 1
+                - 49
+                - 51
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.12
+            "5": 0.21.3
+            "12": 0.21.3
+            "13": linux-x86_64
+device_batch_size:
+    value: 4
+device_type:
+    value: ""
+dtype:
+    value: bfloat16
+embedding_lr:
+    value: 0.2
+eval_every:
+    value: 100
+eval_metrics_every:
+    value: 200
+eval_metrics_max_problems:
+    value: 200
+eval_steps:
+    value: 100
+init_lr_frac:
+    value: 0.02
+leetcode_easy_stop:
+    value: 1000
+leetcode_local_path:
+    value: ""
+leetcode_max_eval:
+    value: 200
+leetcode_medium_stop:
+    value: 2000
+leetcode_system_prompt:
+    value: You are an expert coding assistant. Return a single ```python``` block with your solution and minimal explanation.
+matrix_lr:
+    value: 0.02
+num_epochs:
+    value: 1
+num_iterations:
+    value: -1
+run:
+    value: codingsft
+source:
+    value: mid
+target_examples_per_step:
+    value: 32
+unembedding_lr:
+    value: 0.004
+weight_decay:
+    value: 0
